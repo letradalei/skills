@@ -30,13 +30,11 @@ As skills de redação produzem **rascunhos revisáveis**, não peças prontas. 
 ```text
 .
 ├── .claude-plugin/marketplace.json     ← catálogo (lista o plugin letradalei)
-├── .claude-plugin/plugin.json          ← espelho do manifesto do plugin (submissão no diretório)
 ├── plugins/letradalei/
-│   ├── .claude-plugin/plugin.json
+│   ├── .claude-plugin/plugin.json      ← pasta submetida ao diretório de plugins
 │   ├── .mcp.json                       ← conecta o MCP letradalei
 │   ├── README.md
 │   └── skills/<slug>/SKILL.md          ← uma pasta por skill
-├── scripts/validate-skills.sh
 └── .github/workflows/validate.yml
 ```
 
@@ -52,12 +50,12 @@ Leia o [CONTRIBUTING.md](CONTRIBUTING.md). Em resumo:
 - `name` no frontmatter é **kebab-case puro** (o prefixo `letradalei:` é aplicado automaticamente).
 - Corpo das skills em **português**.
 - Para acesso ao MCP, **carregue a skill `pesquisa`** em vez de repetir o contrato das ferramentas.
-- Valide antes de abrir PR: `bash ./scripts/validate-skills.sh`.
+- Valide antes de abrir PR: `claude plugin validate plugins/letradalei` (o CI roda a mesma checagem).
 
 ## Validação
 
 ```bash
-bash ./scripts/validate-skills.sh
+claude plugin validate plugins/letradalei
 ```
 
 Verifica o `marketplace.json`, os `plugin.json` e o frontmatter de cada `SKILL.md` (campos `name`/`description` e nome sem dois-pontos). O GitHub Actions roda a mesma validação em pushes e pull requests.

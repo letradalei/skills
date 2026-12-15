@@ -1,31 +1,76 @@
-#!/usr/bin/env python3
-"""Colore em vermelho e negrito os marcadores de revisão de uma peça .docx.
+# Utilitários do `.docx` (código de apoio)
 
-As skills de redação da Letra da Lei (peticao, contestacao, fundamentacao,
-analise) inserem marcadores inline que o(a) advogado(a)/magistrado(a) precisa
-resolver antes de protocolar/publicar. Este script percorre o documento e
-aplica cor #FF0000 + negrito a cada ocorrência desses marcadores, para que
-fiquem visualmente óbvios na revisão.
+Material de apoio das skills de redação (`peticao`, `contestacao`, `fundamentacao`, `analise`). O plugin não distribui scripts executáveis: o código abaixo faz parte desta referência. Para usá-lo, siga `saida.md` (grave os dois blocos num diretório temporário, importe e rode). Requer `python-docx` (`pip install python-docx`).
 
-Uso:
-    python scripts/colorir_marcadores.py caminho/para/peca.docx
+## `montar_docx.py`
 
-O arquivo é sobrescrito no mesmo caminho.
+Padrão forense: corpo justificado em Times New Roman 12pt; blocos de citação recuados 1,25 cm em 11pt, sem aspas, com a linha `Fonte:` logo abaixo e uma linha em branco depois. `fonte_linha` deve começar com `Fonte:` e conter citação + `source_url` (lei) ou autoridade/tipo/`search_id`/eficácia (jurisprudência), conforme `citacao-e-formato.md`.
 
-Dependência: python-docx  (pip install python-docx)
+```python
+import os
 
-Marcadores reconhecidos: qualquer trecho entre colchetes cujo conteúdo comece
-por uma das palavras-chave conhecidas (VERIFICAR, CITAÇÃO PENDENTE, FORA DO
-CORPUS, JURISPRUDÊNCIA, DOC. A NUMERAR, CONVICÇÃO JUDICIAL, A REVISAR, TEMA
-PENDENTE, ATENÇÃO). Colchetes comuns de preenchimento (ex.: "[Cidade]",
-"[NOME DO AUTOR]") NÃO são tocados.
+from docx import Document
+from docx.shared import Pt, Cm
+from docx.enum.text import WD_ALIGN_PARAGRAPH
 
-Limitação conhecida: um marcador precisa estar contido em um único "run" do
-.docx (o caso normal quando o texto é gerado pela skill). Marcadores quebrados
-entre runs com formatações diferentes podem não ser coloridos; nesse caso,
-aplique a cor manualmente.
-"""
+CORPO_PT = 12      # corpo do texto
+RECUO_CM = 1.25    # recuo do bloco de citação (≈720 DXA)
+FONTE = "Times New Roman"
 
+
+def nova_peca(corpo_pt: int = CORPO_PT, fonte: str = FONTE) -> Document:
+    """Documento novo com o estilo Normal já justificado, na fonte do padrão."""
+    doc = Document()
+    normal = doc.styles["Normal"]
+    normal.font.name = fonte
+    normal.font.size = Pt(corpo_pt)
+    normal.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+    return doc
+
+
+def paragrafo(doc: Document, texto: str, negrito: bool = False, centralizado: bool = False):
+    """Parágrafo de corpo (justificado por padrão)."""
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER if centralizado else WD_ALIGN_PARAGRAPH.JUSTIFY
+    run = p.add_run(texto)
+    run.bold = negrito
+    return p
+
+
+def titulo(doc: Document, texto: str):
+    """Título centralizado em negrito (ex.: a denominação da ação)."""
+    return paragrafo(doc, texto, negrito=True, centralizado=True)
+
+
+def bloco_citacao(doc: Document, texto: str, fonte_linha: str, corpo_pt: int = CORPO_PT):
+    """Transcrição recuada 1,25 cm, 1pt menor, sem aspas; + linha 'Fonte:'; + linha em branco.
+
+    `fonte_linha` deve começar com 'Fonte:' e conter citacao + source_url (lei)
+    ou autoridade/tipo/search_id/eficacia (jurisprudência), conforme
+    _shared/citacao-e-formato.md.
+    """
+    menor = Pt(corpo_pt - 1)
+    for linha in (texto, fonte_linha):
+        p = doc.add_paragraph()
+        p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+        p.paragraph_format.left_indent = Cm(RECUO_CM)
+        run = p.add_run(linha)
+        run.font.size = menor
+    doc.add_paragraph()  # linha em branco separando do texto seguinte
+
+
+def salvar(doc: Document, caminho: str) -> str:
+    """Cria o diretório se preciso e salva. Retorna o caminho."""
+    os.makedirs(os.path.dirname(caminho) or ".", exist_ok=True)
+    doc.save(caminho)
+    return caminho
+```
+
+## `colorir_marcadores.py`
+
+Colore em vermelho e negrito os marcadores de revisão (qualquer trecho entre colchetes que comece por `VERIFICAR`, `CITAÇÃO PENDENTE`, `FORA DO CORPUS`, `JURISPRUDÊNCIA`, `DOC. A NUMERAR`, `CONVICÇÃO JUDICIAL`, `A REVISAR`, `TEMA PENDENTE` ou `ATENÇÃO`). Placeholders comuns como `[Cidade]` não são tocados. O arquivo é sobrescrito. Limitação: o marcador precisa estar num único run do `.docx`; se não for colorido, aplique `#FF0000` manualmente.
+
+```python
 import copy
 import re
 import sys
@@ -126,7 +171,7 @@ def _iter_paragraphs(container):
 
 def main(argv):
     if len(argv) != 2:
-        sys.exit("Uso: python scripts/colorir_marcadores.py caminho/para/peca.docx")
+        sys.exit("Uso: python colorir_marcadores.py caminho/para/peca.docx")
     path = argv[1]
     try:
         doc = Document(path)
@@ -142,3 +187,4 @@ def main(argv):
 
 if __name__ == "__main__":
     main(sys.argv)
+```

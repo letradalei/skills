@@ -9,5 +9,36 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: chmod +x ./scripts/validate-skills.sh
-      - run: ./scripts/validate-skills.sh
+      - name: Validate manifests and skills
+        run: |
+          python3 - <<'PY'
+          import glob, json, re, sys
+          errors = []
+          manifests = [".claude-plugin/marketplace.json"] + sorted(glob.glob("plugins/*/.claude-plugin/plugin.json"))
+          for m in manifests:
+              try:
+                  json.load(open(m))
+              except Exception as e:
+                  errors.append(f"Invalid or missing JSON: {m} ({e})")
+          skills = sorted(glob.glob("plugins/**/SKILL.md", recursive=True))
+          if not skills:
+              errors.append("No SKILL.md files found")
+          for f in skills:
+              text = open(f).read()
+              front = text.split("---")[1] if text.startswith("---") else ""
+              if not re.search(r"^name:", front, re.M):
+                  errors.append(f"Missing name frontmatter: {f}")
+              if not re.search(r"^description:", front, re.M):
+                  errors.append(f"Missing description frontmatter: {f}")
+              if re.search(r"^name:.*:", front, re.M):
+                  errors.append(f"Skill name must be bare kebab-case: {f}")
+              m = re.search(r"^allowed-tools:\s*(.*)$", front, re.M)
+              if m and set(re.split(r"[,\s]+", m.group(1).strip())) - {"Read", "Grep", "Glob", "LS", ""}:
+                  errors.append(f"allowed-tools beyond Read/Grep/Glob/LS (directory policy): {f}")
+          for f in glob.glob("**/*", recursive=True):
+              if f.endswith((".py", ".sh")) and not f.startswith(".git/"):
+                  errors.append(f"Script file not accepted by the plugin directory: {f}")
+          if errors:
+              sys.exit("\n".join(errors))
+          print(f"Validated {len(skills)} skill(s) and {len(manifests)} manifest(s).")
+          PY
