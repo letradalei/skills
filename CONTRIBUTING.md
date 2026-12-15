@@ -15,15 +15,9 @@ plugins/letradalei/skills/<slug>/SKILL.md
 
 Cada skill é uma pasta com um `SKILL.md`. Material extenso (módulos, tabelas longas) vai em `references/` ao lado, carregado **sob demanda**, veja `analise` como exemplo.
 
-## Scripts
+## Utilitários de `.docx`
 
-Em `plugins/letradalei/scripts/`:
-
-- **`colorir_marcadores.py`** — usado pelas skills de redação (`peticao`, `contestacao`, `fundamentacao`, `analise`). Após gerar o `.docx`, recolore em **vermelho/negrito** os marcadores de revisão (`[VERIFICAR]`, `[CITAÇÃO PENDENTE]`, `[FORA DO CORPUS]`, `[JURISPRUDÊNCIA…]`, `[CONVICÇÃO JUDICIAL…]`, `[DOC. A NUMERAR]`), deixando placeholders comuns (`[Cidade]`) intactos. Uso: `python scripts/colorir_marcadores.py outputs/<peca>.docx`. **Dependência:** `python-docx` (`pip install python-docx`).
-
-Em `scripts/` (raiz do repo):
-
-- **`validate-skills.sh`** — valida `marketplace.json`, os `plugin.json` e o frontmatter de cada `SKILL.md`. Rode antes de abrir PR; o CI roda o mesmo.
+O plugin não distribui scripts (`.py`/`.sh`): o diretório de plugins só aceita Markdown, texto, JSON, YAML e imagens de organizações não verificadas. O código de montagem do `.docx` e de recoloração dos marcadores de revisão fica em `plugins/letradalei/skills/_shared/docx-helpers.md`, e `saida.md` explica como as skills de redação o usam. Não adicione arquivos executáveis ao plugin; a validação roda inline em `.github/workflows/validate.yml`.
 
 ## Convenções
 
@@ -40,12 +34,12 @@ Em `scripts/` (raiz do repo):
 1. Crie `plugins/letradalei/skills/<slug>/SKILL.md` (use uma skill existente como base).
 2. Escreva o `SKILL.md` em torno de **uma** tarefa concreta; ajuste `name` (kebab puro) e `description`.
 3. Se precisar do MCP, instrua a carregar `letradalei:pesquisa`.
-4. Valide: `bash ./scripts/validate-skills.sh`.
+4. Valide abrindo o PR (o CI roda a validação) e com `claude plugin validate plugins/letradalei`.
 
 ## Fluxo de Pull Request
 
 1. Crie um branch a partir de `main`.
-2. Faça as alterações e rode `bash ./scripts/validate-skills.sh` localmente.
+2. Faça as alterações e rode `claude plugin validate plugins/letradalei` localmente.
 3. Abra um PR descrevendo **o quê** e **o porquê**. O CI roda a mesma validação.
 4. Aguarde a revisão. Mantenha o PR focado em uma mudança coerente.
 
