@@ -23,5 +23,6 @@
     "case-law"
   ],
   "icon": "./assets/icon.png",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "mcpServers": "./letradalei-mcp.json"
 }
