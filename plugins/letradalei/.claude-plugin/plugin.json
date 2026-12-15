@@ -1,7 +1,7 @@
 {
   "name": "letradalei",
   "displayName": "Letra da Lei",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Pesquise legislação e jurisprudência brasileiras com citações em nível de artigo e precedente e fontes verificáveis, e redija peças processuais (petição inicial, contestação, recursos, fundamentação) a partir delas. É uma ferramenta de pesquisa jurídica fundamentada nas fontes — não de aconselhamento jurídico.",
   "author": {
     "name": "Letra da Lei",
@@ -10,6 +10,8 @@
   },
   "homepage": "https://letradalei.com/docs",
   "privacyPolicyUrl": "https://letradalei.com/privacidade",
+  "termsOfServiceUrl": "https://letradalei.com/termos",
+  "supportUrl": "https://letradalei.com/contato",
   "repository": "https://github.com/letradalei/skills",
   "license": "MIT",
   "keywords": [
