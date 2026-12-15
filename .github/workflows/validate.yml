@@ -14,7 +14,7 @@ jobs:
           python3 - <<'PY'
           import glob, json, re, sys
           errors = []
-          manifests = [".claude-plugin/marketplace.json"] + sorted(glob.glob("plugins/*/.claude-plugin/plugin.json") + glob.glob("plugins/*/.codex-plugin/plugin.json"))
+          manifests = [".claude-plugin/marketplace.json"] + sorted(glob.glob("plugins/*/.claude-plugin/plugin.json") + glob.glob("openai/*/.codex-plugin/plugin.json"))
           for m in manifests:
               try:
                   json.load(open(m))

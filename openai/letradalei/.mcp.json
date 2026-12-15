@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "letradalei": {
+      "url": "https://mcp.letradalei.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.letradalei.com/authorize",
+            "tokenUrl": "https://mcp.letradalei.com/token",
+            "registrationUrl": "https://mcp.letradalei.com/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}
