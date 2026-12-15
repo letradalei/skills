@@ -2,7 +2,6 @@
 name: contestacao
 description: Redige contestação cível brasileira (CPC arts. 335–342), preliminares (art. 337), mérito com impugnação especificada e eventual reconvenção, fundamentada. Use para "redige uma contestação", "preciso contestar", "fui citado, monta a defesa", "resposta à inicial". Não use para recurso, embargos ou peças posteriores à fase postulatória.
 argument-hint: "[descrição curta, ex.: 'contestação em ação de cobrança' ou caminho do PDF da inicial]"
-compatibility: "Requer python-docx (pip install python-docx) para colorir os marcadores de revisão no .docx gerado."
 metadata:
   version: "0.3.0"
 ---
@@ -229,7 +228,7 @@ OAB/[UF] nº [...]
 
 ## Passo 6, Saída
 
-Siga `../_shared/saida.md` com `<tipo> = contestacao`: monte o `.docx` com os utilitários de `montar_docx.py`, salve `outputs/contestacao-[slug]-[data].docx` + `outputs/contestacao-[slug]-NOTAS.md`, rode `colorir_marcadores.py` e inclua o aviso de itens em vermelho.
+Siga `../_shared/saida.md` com `<tipo> = contestacao`: monte o `.docx` no padrão forense, salve `outputs/contestacao-[slug]-[data].docx` + `outputs/contestacao-[slug]-NOTAS.md`, pinte os marcadores em vermelho e inclua o aviso de itens em vermelho.
 
 ## O que esta skill NÃO faz
 

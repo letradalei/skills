@@ -2,12 +2,6 @@
 
 A Letra da Lei traz o acervo jurídico brasileiro para o Claude: **legislação** e **jurisprudência**, com texto autoritativo em nível de artigo/precedente, verificação de vigência e fontes verificáveis no Planalto. Sobre essa base de pesquisa, o plugin também **redige peças processuais** com fundamentação verificada dispositivo por dispositivo.
 
-## Instalação
-
-```
-/plugin install letradalei --marketplace letradalei/skills
-```
-
 ## Pré-requisito
 
 O servidor MCP **`letradalei`** (`https://mcp.letradalei.com/mcp`) deve estar conectado, autenticação via **OAuth** (login no primeiro uso). As skills verificam a conexão antes de operar e nunca respondem de memória.
@@ -38,7 +32,7 @@ Os resultados trazem `situacao` (vigência) e `is_truncated`: confira antes de c
 | `/letradalei:fundamentacao` | Estrutura a fundamentação de sentença/decisão com checagem do art. 489, § 1º do CPC. |
 | `/letradalei:analise` | Diagnostica a fase processual e redige a peça cabível (réplica, recursos, cumprimento, embargos, ações autônomas etc.). |
 
-As skills de redação produzem **rascunhos revisáveis**, não peças prontas: quem assina, decide estratégia e protocola é o(a) advogado(a) ou magistrado(a) habilitado(a). A peça é salva em `outputs/` e os pontos pendentes (`[VERIFICAR]`, `[CITAÇÃO PENDENTE]`, `[FORA DO CORPUS]` etc.) ficam em **vermelho e negrito** no `.docx` (requer `python-docx`: `pip install python-docx`; sem ele, a minuta sai em Markdown).
+As skills de redação produzem **rascunhos revisáveis**, não peças prontas: quem assina, decide estratégia e protocola é o(a) advogado(a) ou magistrado(a) habilitado(a). A peça é salva em `outputs/` e os pontos pendentes (`[VERIFICAR]`, `[CITAÇÃO PENDENTE]`, `[FORA DO CORPUS]` etc.) ficam em **vermelho e negrito** no `.docx`; se o ambiente não gera `.docx`, a minuta sai em Markdown.
 
 ## Quando usar / não usar
 

@@ -2,7 +2,6 @@
 name: peticao
 description: Redige petição inicial brasileira (CPC art. 319) com fundamentação verificada. Use para "redige uma inicial", "vou ajuizar [ação]", "monta a inicial", "preciso entrar com [ação]", ou qualquer peça inaugural cível, trabalhista, do consumidor, juizado, família ou mandado de segurança. Não use para contestação, recurso ou defesa.
 argument-hint: "[tipo de ação ou descrição curta, ex.: 'indenizatória por dano moral']"
-compatibility: "Requer python-docx (pip install python-docx) para colorir os marcadores de revisão no .docx gerado."
 metadata:
   version: "0.3.0"
 ---
@@ -185,7 +184,7 @@ Rode esta checklist e reporte cada item (as auditorias de citação seguem `../_
 
 ## Passo 5, Saída
 
-Siga `../_shared/saida.md` com `<tipo> = peticao`: monte o `.docx` com os utilitários de `montar_docx.py`, salve `outputs/peticao-[slug]-[data].docx` + `outputs/peticao-[slug]-NOTAS.md`, rode `colorir_marcadores.py` e inclua o aviso de itens em vermelho.
+Siga `../_shared/saida.md` com `<tipo> = peticao`: monte o `.docx` no padrão forense, salve `outputs/peticao-[slug]-[data].docx` + `outputs/peticao-[slug]-NOTAS.md`, pinte os marcadores em vermelho e inclua o aviso de itens em vermelho.
 
 ## O que esta skill NÃO faz
 

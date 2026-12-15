@@ -38,6 +38,14 @@ jobs:
           for f in glob.glob("**/*", recursive=True):
               if f.endswith((".py", ".sh")) and not f.startswith(".git/"):
                   errors.append(f"Script file not accepted by the plugin directory: {f}")
+          # Words the directory's automatic check flags in any plugin file (unverified orgs).
+          flagged = re.compile(r"pip |npm|install|\.mcp\.json|CLAUDE\.md|SessionStart|--allowed|allowedTools|\$\{|\$[A-Za-z_]|&#[0-9]+;|window\.|mktemp|python|bash|curl")
+          for f in glob.glob("plugins/**/*", recursive=True):
+              if f.endswith((".md", ".json", ".yaml", ".yml", ".txt")):
+                  for n, line in enumerate(open(f), 1):
+                      m = flagged.search(line)
+                      if m:
+                          errors.append(f"Text the plugin directory flags ({m.group(0).strip()!r}): {f}:{n}")
           if errors:
               sys.exit("\n".join(errors))
           print(f"Validated {len(skills)} skill(s) and {len(manifests)} manifest(s).")

@@ -10,34 +10,17 @@ Salve sempre:
 
 ## Montagem do `.docx`
 
-Não reimplemente a formatação a cada peça. O plugin não traz scripts executáveis: o código dos utilitários está em `docx-helpers.md` (nesta pasta), em dois blocos Python. Para montar a peça:
+Gere o `.docx` com a ferramenta de criação de documentos disponível no ambiente, aplicando o padrão forense abaixo a **todas** as peças. Se nenhuma estiver disponível, entregue a minuta em Markdown, com os mesmos marcadores, e avise o usuário.
 
-1. Crie um diretório temporário (`mktemp -d`) e grave nele os dois blocos de `docx-helpers.md`, como `montar_docx.py` e `colorir_marcadores.py`, sem alterá-los.
-2. Gere a peça importando as funções (padrão forense: corpo justificado em Times New Roman 12pt; blocos de citação recuados 1,25 cm em 11pt, sem aspas, com a linha `Fonte:` logo abaixo):
-
-```python
-import sys; sys.path.insert(0, "<diretório temporário>")
-from montar_docx import nova_peca, paragrafo, titulo, bloco_citacao, salvar
-
-doc = nova_peca()
-titulo(doc, "AÇÃO DE INDENIZAÇÃO POR DANOS MORAIS")
-paragrafo(doc, "I, DOS FATOS", negrito=True)
-paragrafo(doc, "No dia [VERIFICAR: data], a parte autora ...")
-bloco_citacao(doc, "Art. 14. ...", "Fonte: CDC, art. 14 | <source_url> | situação: vigente | norma: Lei-8078-1990")
-salvar(doc, "outputs/<tipo>-<slug>-<AAAA-MM-DD>.docx")
-```
-
-Assim a formatação fica num único lugar e cada peça herda o mesmo padrão. Requer `python-docx`; se não estiver disponível e não puder ser instalado, entregue a minuta em Markdown e avise o usuário.
+- **Corpo:** texto justificado, Times New Roman 12pt.
+- **Título da peça** (a denominação da ação ou do recurso): centralizado, em negrito.
+- **Seções** (`I, DOS FATOS`, `II, DO DIREITO`...): em negrito.
+- **Transcrição de lei ou precedente:** bloco recuado 1,25 cm à esquerda, justificado, fonte 11pt (1pt menor que o corpo), **sem aspas**, com a linha `Fonte:` logo abaixo no mesmo recuo e uma linha em branco depois.
+- **Nome do arquivo:** `outputs/<tipo>-<slug>-<AAAA-MM-DD>.docx`.
 
 ## Marcadores em vermelho
 
-Os marcadores (`[VERIFICAR]`, `[CITAÇÃO PENDENTE]`, `[FORA DO CORPUS]`, `[JURISPRUDÊNCIA…]`, `[DOC. A NUMERAR]` e os próprios de cada peça) sinalizam o que o(a) profissional precisa resolver antes de assinar. Para que saltem aos olhos, recolora-os em vermelho/negrito depois de gerar o `.docx`:
-
-```bash
-python "<diretório temporário>/colorir_marcadores.py" outputs/<tipo>-<slug>-<AAAA-MM-DD>.docx
-```
-
-O script sobrescreve o arquivo e só toca marcadores de revisão (deixa placeholders comuns como `[Cidade]` intactos). Se não puder rodar, aplique a cor `#FF0000` manualmente a cada marcador. Apague o diretório temporário ao terminar.
+Os marcadores (`[VERIFICAR]`, `[CITAÇÃO PENDENTE]`, `[FORA DO CORPUS]`, `[JURISPRUDÊNCIA…]`, `[DOC. A NUMERAR]` e os próprios de cada peça) sinalizam o que o(a) profissional precisa resolver antes de assinar. Aplique **cor vermelha (#FF0000) e negrito** a cada um, no `.docx` pronto. Placeholders comuns de preenchimento (`[Cidade]`, `[NOME DO AUTOR]`) ficam em formatação normal.
 
 ## Aviso ao usuário (incluir sempre, após entregar a minuta)
 

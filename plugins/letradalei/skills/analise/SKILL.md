@@ -2,7 +2,6 @@
 name: analise
 description: Diagnostica a fase de um processo cível ou trabalhista e redige a peça cabível (réplica, recursos, cumprimento de sentença, embargos, ações autônomas etc.), fundamentada. Use para "o que faço agora?", "perdi a sentença, como recorro?", "cabe [peça/recurso]?". Não use para petição inicial, contestação ou fundamentação judicial, há skills próprias.
 argument-hint: "[fase do processo ou documento recebido, ex.: 'recebi a contestação' ou caminho do PDF da sentença]"
-compatibility: "Requer python-docx (pip install python-docx) para colorir os marcadores de revisão no .docx gerado."
 metadata:
   version: "0.3.0"
 ---
@@ -170,7 +169,7 @@ Para cada dispositivo identificado no diagnóstico e na estrutura, siga `letrada
 
 ## Passo 6, Saída
 
-Siga `../_shared/saida.md` (dois arquivos, `montar_docx.py`, `colorir_marcadores.py`, aviso de itens em vermelho). `<tipo>` é o prefixo da peça diagnosticada:
+Siga `../_shared/saida.md` (dois arquivos, padrão forense do `.docx`, marcadores em vermelho, aviso de itens em vermelho). `<tipo>` é o prefixo da peça diagnosticada:
 
 `replica`, `tutela-antecipada-antecedente`, `tutela-cautelar-antecedente`, `apelacao`, `agravo-instrumento`, `embargos-declaracao`, `cumprimento-sentenca`, `impugnacao-cumprimento`, `embargos-execucao`, `excecao-pre-executividade`, `embargos-terceiro`, `recurso-ordinario-trt`, `recurso-inominado-jec`, `recurso-extraordinario`, `recurso-especial`, `agravo-are`, `agravo-aresp`, `agravo-interno`, `recurso-ordinario-constitucional`, `embargos-divergencia`, `reclamacao`, `acao-rescisoria`, `oposicao`, `suspensao-seguranca`, `suscitacao-irdr`.
 
