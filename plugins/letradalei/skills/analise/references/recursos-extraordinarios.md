@@ -57,7 +57,7 @@ O acórdão [ou "o acórdão que rejeitou os embargos de declaração"] foi publ
 em [data]. Prazo de 15 dias úteis (art. 1.003, §5º do CPC):
 
     [texto literal do art. 1.003, §5º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [VERIFICAR: data-limite exata, contar 15 dias úteis a partir de [data+1], descontando
 feriados forenses nacionais e locais. Confirmar no sistema do tribunal antes do protocolo.]
@@ -71,7 +71,7 @@ nº [deixar em branco, mesma petição/data], nos termos do art. 1.031 do Códig
 Processo Civil:
 
     [texto literal do art. 1.031 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 O Recurso Especial será processado primeiro pelo Superior Tribunal de Justiça;
 somente após a decisão do STJ, ou após a remessa por inadmissibilidade, os
@@ -85,12 +85,12 @@ alínea "a", da Constituição Federal, pois o acórdão recorrido contraria dir
 os seguintes dispositivos constitucionais:
 
     [texto literal de cada dispositivo constitucional via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: CF-1988
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: CF-1988
 
 Os requisitos do art. 1.029 do CPC estão presentes:
 
     [texto literal do art. 1.029 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 III, DO PREQUESTIONAMENTO
 
@@ -131,7 +131,7 @@ A matéria constitucional debatida nestes autos é objeto do RE [número]/[UF]
 nos termos do art. 1.035, §1º, do CPC:
 
     [texto literal do art. 1.035 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [VERIFICAR: confirmar o status atual do Tema [N] antes do protocolo, se pendente,
 manter pedido de sobrestamento; se julgado, adaptar pedido para aplicação do resultado.]
@@ -150,7 +150,7 @@ VI.[A], VIOLAÇÃO AO [ART. X, INCISO Y, DA CF], [NOME DA GARANTIA/PRINCÍPIO]
 [Citar o dispositivo constitucional via MCP.]
 
     [texto literal do dispositivo constitucional via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: CF-1988
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: CF-1988
 
 [Explicar o que o dispositivo garante e como o acórdão recorrido o violou.
 2-4 parágrafos de subsunção: (i) o que a CF diz, (ii) o que o tribunal decidiu,
@@ -170,7 +170,7 @@ Requer a Recorrente o sobrestamento do presente recurso até o julgamento defini
 RE [número]/[UF] (Tema [N] da Repercussão Geral), nos termos do art. 1.037, II, do CPC:
 
     [texto literal do art. 1.037, II via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 VIII, DO PEDIDO
 
@@ -229,7 +229,7 @@ e nos arts. 1.029 a 1.032 do Código de Processo Civil.
 I, DA TEMPESTIVIDADE
 
     [texto literal do art. 1.003, §5º via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [VERIFICAR: data-limite, 15 dias úteis a partir de [data+1], desconto de feriados.]
 Preparo: [FORA DO CORPUS, conferir tabela do STJ e do tribunal de origem.]
@@ -240,7 +240,7 @@ nº [deixar em branco, mesma petição/data], nos termos do art. 1.031 do Códig
 Processo Civil:
 
     [texto literal do art. 1.031 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 O Superior Tribunal de Justiça examinará o presente Recurso Especial em primeiro
 lugar; somente após o julgamento, ou remessa por inadmissibilidade, os autos
@@ -282,7 +282,7 @@ VI, DAS RAZÕES
 VI.[A], VIOLAÇÃO AO ART. [X] DA [LEI FEDERAL]
 
     [texto literal do dispositivo legal via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: [lei_slug]
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: [norma_slug]
 
 [Explicar o que a norma determina e como o acórdão a contrariou.
 2-4 parágrafos de subsunção: (i) o que a lei diz, (ii) o que o tribunal decidiu,
@@ -299,7 +299,7 @@ Requer o(a) Recorrente:
      (art. 85, §11, CPC):
 
     [texto literal do art. 85, §11, via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 Termos em que pede deferimento.
 [Cidade], [data].
@@ -340,7 +340,7 @@ inadmitiu o Recurso [Extraordinário / Especial] interposto nestes autos.
 I, DA TEMPESTIVIDADE
 
     [texto literal do art. 1.003, §5º via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [VERIFICAR: data-limite, 15 dias úteis a partir de [data+1].]
 
@@ -350,10 +350,10 @@ A decisão agravada inadmitiu o Recurso [Extraordinário / Especial] com fundame
 no art. 1.030, inciso V, do Código de Processo Civil:
 
     [texto literal do art. 1.042 via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
     [texto literal do art. 1.030, V via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 III, DO ACÓRDÃO INADMISSOR
 
@@ -406,7 +406,7 @@ Quatro hipóteses:
 | IV | **Processos de competência originária**: turma diverge de outra turma ou seção | Ex.: divergência em habeas corpus originário |
 
 **Nota crítica, prazo:**
-O CPC não fixa prazo próprio para os embargos de divergência, remete ao regimento interno do respectivo tribunal (art. 1.044). No STJ (RISTJ art. 267) e no STF (RISTF art. 330), o prazo é de **15 dias** contados da publicação do acórdão embargado. `[VERIFICAR: confirmar o prazo atual no RISTJ/RISTF, regimento interno é [FORA DO CORPUS] desta skill.]`
+O CPC não fixa prazo próprio para os embargos de divergência, remete ao regimento interno do respectivo tribunal (art. 1.044). O prazo de interposição é de **15 dias úteis** (CPC art. 1.003, § 5º); o regimento só cuida do procedimento: o RISTJ (art. 266) trata do cabimento e o art. 267 do prazo de **impugnação** do embargado, e o RISTF (art. 330) do cabimento. Os regimentos estão no acervo: busque-os com `legislacao___buscar_infralegal` (`autoridade: "STJ"` ou `"STF"`) e transcreva o texto retornado. `[VERIFICAR: conferir no regimento vigente se há prazo específico além do CPC.]`
 
 **Nota crítica, interrupção do prazo para RE (art. 1.044, §1º):**
 A interposição de embargos de divergência no STJ **interrompe o prazo** para interposição de recurso extraordinário por qualquer das partes. Isso significa que, ao optar pelos embargos de divergência no STJ, o prazo do RE recomeça do zero com a publicação do acórdão que julgar os embargos.
@@ -447,7 +447,7 @@ DO CORPUS] desta skill. Data-limite estimada: [data].]
 II, DO CABIMENTO, DA DIVERGÊNCIA (art. 1.043)
 
     [texto literal do art. 1.043, caput e inciso aplicável, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 O acórdão embargado diverge do acórdão paradigma nos seguintes termos:
 
@@ -475,7 +475,7 @@ paradigma ou uma síntese que harmonize os entendimentos. Buscar via MCP os
 dispositivos legais/constitucionais pertinentes à questão de fundo.]
 
     [texto literal do dispositivo legal/constitucional pertinente via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: [lei_slug]
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: [norma_slug]
 
 [Aplicação: por que o acórdão paradigma acertou e o acórdão embargado errou.
 2-4 parágrafos.]
@@ -483,7 +483,7 @@ dispositivos legais/constitucionais pertinentes à questão de fundo.]
 IV, DA INTERRUPÇÃO DO PRAZO PARA RE (se interposto no STJ, art. 1.044, §1º)
 
     [texto literal do art. 1.044, §1º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 [Incluir este item apenas quando o embargante (ou a parte contrária) pretende
 também interpor RE: registrar a interrupção para não perder o prazo do RE.]

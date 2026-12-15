@@ -101,7 +101,7 @@ Para cada fato narrado na inicial, classifique internamente (para fins de estrat
 
 ## Passo 3, Pesquisa legal
 
-Para cada tese, preliminar ou mérito, siga `letradalei:pesquisa`: identifique a norma, busque o dispositivo, verifique `situacao` e registre o bloco de citação no formato de `../_shared/citacao-e-formato.md`. Norma fora do acervo → `[FORA DO CORPUS]`.
+Para cada tese, preliminar ou mérito, siga `letradalei:pesquisa`: identifique a norma, busque o dispositivo, verifique `situacao` e registre o bloco de citação no formato de `../_shared/citacao-e-formato.md`. Norma estadual, municipal ou infralegal também se busca (veja `letradalei:pesquisa`); só o que a busca não devolve vira `[FORA DO CORPUS]`. Se os fatos são de data certa, busque a redação daquela data (`data_referencia`).
 
 ## Passo 4, Estrutura da peça
 
@@ -224,7 +224,7 @@ OAB/[UF] nº [...]
 3. **Impugnação especificada** (art. 341). Cada fato da inicial classificado? Lacuna = confissão ficta, perigosíssimo.
 4. **Pedido contraposto vs. reconvenção.** Se rito é juizado, é pedido contraposto (Lei 9.099), verificar.
 5. **Documentos.** Procuração + comprovantes da versão da(o) ré(u), listados?
-6. **Auditoria de citação** (segue `../_shared/citacao-e-formato.md`): todo dispositivo tem `citacao` + `source_url`? Toda jurisprudência tem `search_id` + `eficacia`? Sem isso = de memória = inválida; remover ou converter em marcador.
+6. **Auditoria de citação** (segue `../_shared/citacao-e-formato.md`): todo dispositivo tem `citacao` + `source_url`? Toda jurisprudência tem `citacao` + `search_id`? Sem isso = de memória = inválida; remover ou converter em marcador.
 7. **Marcadores remanescentes:** `[VERIFICAR]`, `[CITAÇÃO PENDENTE]`, `[FORA DO CORPUS]`, `[JURISPRUDÊNCIA]`, `[DOC. A NUMERAR]`, todos listados no `NOTAS.md`.
 
 ## Passo 6, Saída

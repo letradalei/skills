@@ -25,11 +25,11 @@ O rascunho **não é peça pronta**, é andaime revisável. Quem assina, ajusta 
 - **`../_shared/citacao-e-formato.md`** — como uma fonte verificada entra na peça e como o bloco de citação é formatado no `.docx` (vale para lei e jurisprudência).
 - **`../_shared/saida.md`** — arquivos de saída, montagem do `.docx`, marcadores em vermelho e bloco de notas.
 
-Regras desta peça, além da `pesquisa`: citação sem `citacao` + `source_url` → `[CITAÇÃO PENDENTE]`; `situacao` ≠ `vigente` → `[VERIFICAR VIGÊNCIA, situação: <X>]`; norma estadual/municipal/infralegal → `[FORA DO CORPUS]`; busca vazia/contraditória → registre via `acervo · reclame_aqui` antes de seguir.
+Regras desta peça, além da `pesquisa`: citação sem `citacao` + `source_url` → `[CITAÇÃO PENDENTE]`; `situacao` ≠ `vigente` → `[VERIFICAR VIGÊNCIA, situação: <X>]`; norma estadual/municipal/infralegal se busca (`legislacao___buscar_estadual` / `_municipal` / `_infralegal`) e só o que a busca não devolve vira `[FORA DO CORPUS]`; busca vazia/contraditória → registre via `acervo___enviar_feedback` antes de seguir.
 
 **Fontes específicas desta skill (além de lei e jurisprudência):**
 - **Autos do processo.** Quando o usuário enviar o processo ou documentos dos autos, a skill pode extrair e citar conteúdo das peças já produzidas — sobretudo petições anteriores da parte que o usuário representa (revelam as teses sustentadas e o que foi prequestionado). O **acórdão recorrido** e outras decisões dos autos **não são jurisprudência**: são objeto do recurso e podem ser citados literalmente para demonstrar o cabimento ou o erro. Sinalize a fonte: `Fonte: [nome do documento nos autos], [data/ID], autos nº [...]`. Nunca atribua à parte contrária argumento que não conste dos autos.
-- **Recurso Extraordinário (RE ao STF).** Jurisprudência do STF é estruturalmente necessária: use `jurisprudencia-federal · buscar_precedentes` com `autoridade: "STF"` para localizar o Tema de Repercussão Geral aplicável. Sem resultado pertinente → `[JURISPRUDÊNCIA, confirmar Tema e tese antes do protocolo]`.
+- **Recurso Extraordinário (RE ao STF).** Jurisprudência do STF é estruturalmente necessária: use `jurisprudencia___buscar_federal` com `autoridade: "STF"` para localizar o Tema de Repercussão Geral aplicável. Sem resultado pertinente → `[JURISPRUDÊNCIA, confirmar Tema e tese antes do protocolo]`.
 
 ## Passo 1, Guardrail: sem fase, sem peça
 
@@ -124,7 +124,7 @@ Quando o Passo 2 identificar a fase mas não houver módulo correspondente, a sk
 
 ## Passo 4, Pesquisa legal
 
-Para cada dispositivo identificado no diagnóstico e na estrutura, siga `letradalei:pesquisa`: identifique a norma (CPC, CLT, CC, lei especial), busque, verifique `situacao` e registre o bloco no formato de `../_shared/citacao-e-formato.md`. Norma fora do corpus → `[FORA DO CORPUS]`. **Sem suplementação silenciosa:** MCP retornou pouco/nada → pergunte ao usuário antes de buscar fora.
+Para cada dispositivo identificado no diagnóstico e na estrutura, siga `letradalei:pesquisa`: identifique a norma (CPC, CLT, CC, lei especial), busque, verifique `situacao` e registre o bloco no formato de `../_shared/citacao-e-formato.md`. Só a norma que a busca não devolve vira `[FORA DO CORPUS]` (estadual, municipal e infralegal têm ferramenta própria). Se os fatos são de data certa, busque a redação daquela data (`data_referencia`). **Sem suplementação silenciosa:** MCP retornou pouco/nada → pergunte ao usuário antes de buscar fora.
 
 **Prioridades de busca por tipo de peça:**
 
@@ -149,11 +149,11 @@ Para cada dispositivo identificado no diagnóstico e na estrutura, siga `letrada
 | Agravo em RE / Agravo em REsp | CPC arts. 1.042, 1.030 V, 1.003 §5º | Lei-13105-2015 |
 | Embargos de divergência | CPC arts. 1.043 (caput e §§1º-5º), 1.044 (caput e §§1º-2º); dispositivo legal/constitucional da questão de fundo via MCP; acórdão paradigma com `[JURISPRUDÊNCIA NÃO VERIFICADA VIA MCP]` | Lei-13105-2015 |
 | Agravo Interno | CPC arts. 1.021, 1.021 §2º; se hipótese 2: também art. 1.030 §2º | Lei-13105-2015 |
-| Recurso Ordinário Constitucional | CF art. 102 II ou 105 II; CPC arts. 1.027, 1.028; prazo: 15 dias úteis (art. 1.003 §5º) na regra geral, inclusive HC ao STF (102 II "a"); 5 dias (Lei 8.038 art. 30, `[VERIFICAR/FORA DO CORPUS]`) só no HC ao STJ (105 II "a"); dispositivo legal violado | CF-1988 + Lei-13105-2015 |
+| Recurso Ordinário Constitucional | CF art. 102 II ou 105 II; CPC arts. 1.027, 1.028; prazo: 15 dias úteis (art. 1.003 §5º) na regra geral, inclusive HC ao STF (102 II "a"); 5 dias (Lei 8.038 art. 30, no acervo) só no HC ao STJ (105 II "a"); dispositivo legal violado | CF-1988 + Lei-13105-2015 |
 | Reclamação constitucional | CPC arts. 988 (caput, inciso e §§4º/5º), 989, 992 | Lei-13105-2015 |
 | Ação Rescisória | CPC arts. 966 (inciso e §§1º/5º/6º), 967, 968 (I, II, §§1º/2º), 969, 970, 975 (caput e §§1º/2º/3º) | Lei-13105-2015 |
 | Oposição | CPC arts. 682, 683 (caput e par. único), 684, 685 (caput e par. único), 686 | Lei-13105-2015 |
-| Suspensão de segurança | Lei 12.016/2009 art. 15 (caput e §§1º-5º) no corpus; Lei 8.437/1992 art. 4 [FORA DO CORPUS, transcrever manualmente] | Lei-12016-2009 |
+| Suspensão de segurança | Lei 12.016/2009 art. 15 (caput e §§1º-5º); Lei 8.437/1992 art. 4 (no acervo; leia a observação sobre a redação dada por MP não convertida) | Lei-12016-2009, Lei-8437-1992 |
 | Suscitação de IRDR | CPC arts. 976 (caput e §§1º-5º), 977 (caput e par. único), 978, 980 (caput e par. único), 982 (caput e §§1º-5º), 985 (caput e §§1º-2º), 987 (caput e §§1º-2º); dispositivo legal controvertido via MCP | Lei-13105-2015 |
 
 ## Passo 5, Conferências antes da entrega
@@ -166,7 +166,7 @@ Para cada dispositivo identificado no diagnóstico e na estrutura, siga `letrada
    - **Peças ordinárias:** remova e substitua por `[JURISPRUDÊNCIA, a ser inserida pelo(a) advogado(a)]`.
    - **Recurso Extraordinário:** toda jurisprudência deve estar marcada `[JURISPRUDÊNCIA NÃO VERIFICADA VIA MCP, confirmar número, data e texto exato do julgado antes do protocolo]`. Tema de Repercussão Geral sem marcador = falha grave.
 6. **Marcadores remanescentes** listados no `NOTAS.md`.
-7. **Depósito recursal (trabalhista).** Se empregador recorrente, mencionado e marcado `[FORA DO CORPUS]`?
+7. **Depósito recursal (trabalhista).** Se empregador recorrente, mencionado, com a regra citada (CLT art. 899; IN TST 3/1993) e o valor corrigido marcado `[VERIFICAR]`?
 
 ## Passo 6, Saída
 
@@ -182,6 +182,6 @@ No bloco de notas, inclua o prazo (legal + data de publicação + data-limite es
 - **Não calcula prazo final.** Devolve o texto legal do prazo (via MCP) e os marcos; a contagem no PJe/eSAJ, com feriados forenses, recesso (CPC art. 220) e suspensões, é do(a) advogado(a).
 - **Não confirma cabimento de agravo sem consultar o art. 1.015 via MCP.** O rol é taxativo; a skill verifica o inciso antes de afirmar que cabe agravo.
 - **Não insere jurisprudência sem marcador.** Em peças ordinárias é vedada e sai como `[JURISPRUDÊNCIA, a ser inserida pelo(a) advogado(a)]`. No RE, precedentes do STF podem entrar, mas sempre marcados `[JURISPRUDÊNCIA NÃO VERIFICADA VIA MCP, ...]`. Nenhum precedente entra limpo, sem marcador, em nenhuma peça.
-- **Não cobre normas estaduais ou tabelamentos do tribunal.** Custas, depósito recursal, tabela de honorários periciais → `[FORA DO CORPUS]`.
+- **Não cobre tabelamentos do tribunal.** Custas, valor corrigido do depósito recursal, tabela de honorários periciais, feriados forenses → `[FORA DO CORPUS]`. Leis estaduais, municipais e atos infralegais (CNJ, regimentos, IN do TST) se buscam; só o que a busca não devolver vira marcador.
 - **Não decide estratégia.** "Apelar ou embargar primeiro?" é decisão profissional; a skill produz a peça escolhida.
 - **Não substitui o(a) advogado(a).** Produz rascunho; assinatura, responsabilidade e estratégia são da pessoa habilitada na OAB.

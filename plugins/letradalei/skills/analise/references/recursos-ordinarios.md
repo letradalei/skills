@@ -38,7 +38,7 @@ I, DA TEMPESTIVIDADE E DO PREPARO
 A sentença foi publicada em [data]. Prazo de 15 dias úteis (art. 1.003, §5º do CPC):
 
     [texto literal do art. 1.003, §5º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [VERIFICAR: data-limite exata no sistema do tribunal, feriados forenses e
 recesso (art. 220 do CPC) são fora do corpus desta skill.]
@@ -54,7 +54,7 @@ II.1, DA SÍNTESE DA SENTENÇA RECORRIDA
 II.2, DAS PRELIMINARES  (art. 1.009, §1º, omitir se não houver)
 
     [texto literal do art. 1.009, §1º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Questões resolvidas interlocutoriamente sem agravo cabível, trazer aqui.]
 
@@ -63,14 +63,14 @@ II.3, DO MÉRITO, ERROR IN JUDICANDO   (se erro de direito ou de fato)
 Dispõe o art. 1.009, caput, do CPC:
 
     [texto literal do art. 1.009 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 II.3.1, [Tese de erro 1, ex.: Da equivocada aplicação do art. X]
 
 Dispõe o art. [...] do [...]:
 
     [texto literal via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: [lei_slug]
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: [norma_slug]
 
 [Aplicação: como a sentença errou ao aplicar ou não aplicar esse dispositivo
 ao caso. Subsunção correta que o(a) apelante propõe. 2-4 parágrafos.]
@@ -85,7 +85,7 @@ Citar o artigo violado via MCP.]
 III, DO EFEITO SUSPENSIVO   (se aplicável, art. 1.012, omitir se não for o caso)
 
     [texto literal do art. 1.012 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Requerer efeito suspensivo se a hipótese do §1º for aplicável; ou registrar
 que a apelação tem efeito suspensivo automático pela regra geral.]
@@ -100,7 +100,7 @@ Requer o(a) apelante:
      §11, do CPC):
 
     [texto literal do art. 85, §11, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
   d) [se efeito suspensivo] a concessão de efeito suspensivo na forma do art. 1.012.
 
@@ -139,12 +139,12 @@ em face da decisão interlocutória proferida em [data], com fundamento no
 art. 1.015, [inciso], do CPC:
 
     [texto literal do art. 1.015, [inciso], via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 I, DA TEMPESTIVIDADE
 
     [texto literal do art. 1.016 + art. 1.003, §5º via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [VERIFICAR: data-limite, feriados forenses são [FORA DO CORPUS].]
 
@@ -159,7 +159,7 @@ III, DAS RAZÕES
 IV, DA TUTELA RECURSAL   (art. 1.019, I, omitir se não houver)
 
     [texto literal do art. 1.019, I, via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Demonstrar probabilidade do direito + perigo de dano, se aplicável.]
 
@@ -206,14 +206,14 @@ Embargado(a): [...]
 com fundamento no art. 1.022 do CPC:
 
     [texto literal do art. 1.022 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 I, DA TEMPESTIVIDADE
 
 Prazo de 5 dias úteis (art. 1.023 do CPC):
 
     [texto literal do art. 1.023 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 II, DA [OMISSÃO / CONTRADIÇÃO / OBSCURIDADE / ERRO MATERIAL]
 
@@ -226,7 +226,7 @@ Requer o(a) embargante o acolhimento dos embargos para, nos termos do art. 1.024
 do CPC:
 
     [texto literal do art. 1.024 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [suprir a omissão de [argumento] / sanar a contradição entre [trecho A] e
 [trecho B] / esclarecer a obscuridade em [ponto] / corrigir o erro material
@@ -245,7 +245,7 @@ Termos em que pede deferimento.
 - A sentença da Vara do Trabalho foi lida? Pedir o arquivo.
 - O(a) recorrente é o empregador ou o empregado?
 - Data da publicação/intimação. (Prazo: **8 dias corridos**, CLT art. 895; verificar via MCP. ATENÇÃO: prazo em dias **corridos**, não úteis como no CPC, erro crasso frequente.)
-- Se empregador: confirmou o depósito recursal obrigatório? (CLT art. 899, buscar via MCP; valor-limite vigente é `[FORA DO CORPUS]`, conferir tabela TST.)
+- Se empregador: confirmou o depósito recursal obrigatório? (CLT art. 899, buscar via MCP; a regra e o valor-base estão na IN TST 3/1993, que se busca em `legislacao___buscar_infralegal` com `autoridade: "TST"`; o valor **corrigido** do ano sai em ato do TST e pode não estar no acervo: `[VERIFICAR: valor-limite vigente, conferir a tabela do TST]`.)
 - Quais são as teses de erro da sentença?
 
 **Nota crítica, prazo:** buscar o art. 895, I, da CLT via MCP **antes** de qualquer cálculo de prazo. O prazo de 8 dias corridos é regra trabalhista, não confundir com os 15 dias úteis do CPC. Apresentar o texto literal ao usuário.
@@ -268,7 +268,7 @@ em face da sentença proferida em [data] pela [Nª] Vara do Trabalho de [Comarca
 com fundamento no art. 895, I, da CLT:
 
     [texto literal do art. 895, I, da CLT via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: DL-5452-1943
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: DL-5452-1943
 
 I, DA TEMPESTIVIDADE
 
@@ -280,9 +280,9 @@ são [FORA DO CORPUS].]
 [Se empregador] Depósito recursal recolhido nos termos do art. 899 da CLT:
 
     [texto literal do art. 899 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: DL-5452-1943
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: DL-5452-1943
 
-Valor do depósito: [FORA DO CORPUS, conferir tabela vigente do TST].
+Valor do depósito: [VERIFICAR: valor corrigido vigente, conferir a tabela do TST; regra em IN TST 3/1993].
 
 II, DAS RAZÕES RECURSAIS
 
@@ -295,7 +295,7 @@ II.2, [TESE DE ERRO 1, ex.: Da inexistência de vínculo empregatício (CLT art.
 Dispõe o art. 3º da CLT:
 
     [texto literal via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: DL-5452-1943
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: DL-5452-1943
 
 [Aplicação ao caso. Como a sentença errou ao subsumir os fatos ao art. 3º.
 2-4 parágrafos de subsunção correta.]
@@ -351,7 +351,7 @@ O ROC é **recurso ordinário**, devolve ao tribunal superior a matéria de **fa
 
 **Nota crítica, prazo (regra geral 15 dias; uma exceção de 5 dias):**
 - **Regra geral, 15 dias úteis (art. 1.003, §5º, do CPC):** aplica-se à esmagadora maioria dos ROC, mandado de segurança, habeas data, mandado de injunção e também o **habeas corpus julgado por Tribunal Superior rumo ao STF** (CF art. 102, II, "a"). Buscar via MCP.
-- **Exceção, 5 dias (Lei 8.038/1990, art. 30):** **apenas** o ROC em **habeas corpus decidido por TRF ou TJ rumo ao STJ** (CF art. 105, II, "a"). Dispositivo não revogado pelo CPC/2015. `[VERIFICAR: Lei 8.038/1990 provavelmente está fora do corpus do MCP, confirmar o prazo de 5 dias e o texto do art. 30 antes do protocolo.]`
+- **Exceção, 5 dias (Lei 8.038/1990, art. 30):** **apenas** o ROC em **habeas corpus decidido por TRF ou TJ rumo ao STJ** (CF art. 105, II, "a"). Dispositivo não revogado pelo CPC/2015. O art. 30 está no acervo: busque `Lei-8038-1990` com `acervo___consultar` e transcreva o texto retornado.
 - Confundir os dois prazos é erro grave. Identificar primeiro a alínea de cabimento (102 II "a" → 15 dias; 105 II "a" em HC → 5 dias); na dúvida sobre HC, adotar o menor (5 dias) e confirmar.
 
 **Nota crítica, endereçamento:**
@@ -388,12 +388,11 @@ I, DA TEMPESTIVIDADE
 publicado em [data]. Prazo de 15 dias úteis (art. 1.003, §5º, do CPC):
 
     [texto literal do art. 1.003, §5º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Exceção, HC ao STJ (CF art. 105, II, "a"):] O acórdão foi publicado em [data].
 Prazo de 5 dias (Lei 8.038/1990, art. 30).
-[VERIFICAR: Lei 8.038/1990 provavelmente está fora do corpus, confirmar prazo de
-5 dias e texto do art. 30. Esta exceção vale SÓ para HC rumo ao STJ; nas demais
+[Transcrever o art. 30 da Lei 8.038/1990 retornado pelo MCP (`Lei-8038-1990`). Esta exceção vale SÓ para HC rumo ao STJ; nas demais
 hipóteses de ROC o prazo é de 15 dias úteis do CPC.]
 
 [VERIFICAR: data-limite exata no sistema do tribunal, feriados forenses e
@@ -406,10 +405,10 @@ O presente recurso é cabível com fundamento no art. [102, II, "a" / 105, II,
 decidido em única instância pelo [Tribunal]:
 
     [texto literal do art. 102, II ou 105, II via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: CF-1988
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: CF-1988
 
     [texto literal do art. 1.027 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 São preenchidos os dois requisitos de cabimento: (i) a decisão é DENEGATÓRIA, e
 (ii) foi proferida em competência originária ([única instância]) do [Tribunal].
@@ -430,7 +429,7 @@ IV.1, [Tese 1, ex.: Do direito líquido e certo violado / Da ilegalidade do
 ato coator]
 
     [texto literal do dispositivo legal violado via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: [lei_slug]
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: [norma_slug]
 
 [Subsunção: por que o ato impugnado é ilegal/abusivo e por que a denegação
 errou. Revolver os fatos e as provas dos autos livremente. 2-4 parágrafos.]
@@ -498,7 +497,7 @@ proferida em [data], nos termos a seguir.
 I, DA TEMPESTIVIDADE
 
     [texto literal do art. 1.021, §2º via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [VERIFICAR: data-limite, 15 dias úteis a partir de [data+1].]
 
@@ -510,7 +509,7 @@ A decisão agravada é monocrática, proferida pelo(a) Exmo(a). Sr(a).
 para submeter ao colegiado qualquer decisão monocrática do relator:
 
     [texto literal do art. 1.021, caput, via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Hipótese 2, decisão do Presidente/VP por conformidade com repetitivos:]
 A decisão agravada foi proferida pelo(a) Presidente/Vice-Presidente do [Tribunal]
@@ -520,10 +519,10 @@ sobrestamento indevido]. O art. 1.030, §2º, do CPC prevê que desta decisão
 cabe Agravo Interno:
 
     [texto literal do art. 1.030, §2º via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
     [texto literal do art. 1.021, caput, via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 III, DA DECISÃO AGRAVADA
 

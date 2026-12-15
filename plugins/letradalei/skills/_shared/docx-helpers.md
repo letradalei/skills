@@ -4,7 +4,7 @@ Material de apoio das skills de redação (`peticao`, `contestacao`, `fundamenta
 
 ## `montar_docx.py`
 
-Padrão forense: corpo justificado em Times New Roman 12pt; blocos de citação recuados 1,25 cm em 11pt, sem aspas, com a linha `Fonte:` logo abaixo e uma linha em branco depois. `fonte_linha` deve começar com `Fonte:` e conter citação + `source_url` (lei) ou autoridade/tipo/`search_id`/eficácia (jurisprudência), conforme `citacao-e-formato.md`.
+Padrão forense: corpo justificado em Times New Roman 12pt; blocos de citação recuados 1,25 cm em 11pt, sem aspas, com a linha `Fonte:` logo abaixo e uma linha em branco depois. `fonte_linha` deve começar com `Fonte:` e conter citação + `source_url` (lei) ou autoridade/tipo/`search_id`/situação (jurisprudência), conforme `citacao-e-formato.md`.
 
 ```python
 import os
@@ -46,7 +46,7 @@ def bloco_citacao(doc: Document, texto: str, fonte_linha: str, corpo_pt: int = C
     """Transcrição recuada 1,25 cm, 1pt menor, sem aspas; + linha 'Fonte:'; + linha em branco.
 
     `fonte_linha` deve começar com 'Fonte:' e conter citacao + source_url (lei)
-    ou autoridade/tipo/search_id/eficacia (jurisprudência), conforme
+    ou autoridade/tipo/search_id/situação (jurisprudência), conforme
     _shared/citacao-e-formato.md.
     """
     menor = Pt(corpo_pt - 1)

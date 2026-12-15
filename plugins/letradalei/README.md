@@ -2,24 +2,31 @@
 
 A Letra da Lei traz o acervo jurídico brasileiro para o Claude: **legislação** e **jurisprudência**, com texto autoritativo em nível de artigo/precedente, verificação de vigência e fontes verificáveis no Planalto. Sobre essa base de pesquisa, o plugin também **redige peças processuais** com fundamentação verificada dispositivo por dispositivo.
 
+## Instalação
+
+```
+/plugin install letradalei --marketplace letradalei/skills
+```
+
 ## Pré-requisito
 
 O servidor MCP **`letradalei`** (`https://mcp.letradalei.com/mcp`) deve estar conectado, autenticação via **OAuth** (login no primeiro uso). As skills verificam a conexão antes de operar e nunca respondem de memória.
 
-## Ferramentas do MCP (grupo · operação)
+## Ferramentas do MCP
 
 | Ferramenta | O que faz |
 |---|---|
-| `acervo · listar` | Descobre a cobertura, áreas e leis (`dominio: "legislacao"`) ou tribunais/tipos/eficácia (`dominio: "jurisprudencia"`). |
-| `legislacao-federal · buscar_artigos` | Busca semântica de artigos; retorna `texto`, `citacao`, `situacao`, `source_url`. |
-| `legislacao-federal · explorar_contexto` | Navega o sumário da lei e as relações de um artigo (`cita`/`citado_por`/`altera`). |
-| `acervo · consultar` | Texto **integral** (não truncado) de artigos ou precedentes. |
-| `jurisprudencia-federal · buscar_precedentes` | Súmulas, temas, OJs e acórdãos do STF/STJ/TST/CARF. |
-| `jurisprudencia-federal · buscar_vinculantes` | Só precedentes vinculantes (art. 927 CPC). |
-| `jurisprudencia-estadual · buscar_vinculantes` | IRDRs dos TJs (parâmetro `localidade` obrigatório). |
-| `acervo · reclame_aqui` | Registra lacunas/erros do acervo para a equipe da Letra da Lei. |
+| `legislacao___buscar_federal` | Busca semântica de artigos da legislação federal (CF, emendas, leis, MPs, decretos); com `data_referencia`, a redação de uma data. |
+| `legislacao___buscar_infralegal` | Resoluções, instruções normativas, portarias, regimentos internos e normas de agências e conselhos (CNJ, BCB, CMN, ANS, ANEEL, OAB, ...). |
+| `legislacao___buscar_estadual` | Leis estaduais, por UF. |
+| `legislacao___buscar_municipal` | Leis municipais, por município. |
+| `jurisprudencia___buscar_federal` | Súmulas, temas, IRDR/IAC, OJs e acórdãos do STF, STJ, TST, TSE, TRFs, TRTs, TNU, TCU, CARF e outros. |
+| `jurisprudencia___buscar_estadual` | Acórdãos e precedentes vinculantes (IRDR/IAC) dos TJs, TJMs e Tribunais de Contas. |
+| `acervo___consultar` | Texto **integral** de artigos e precedentes, com observações editoriais e relações (o que cita, quem aplica, distingue ou supera). |
+| `acervo___listar` | Descobre a cobertura: áreas, órgãos infralegais, municípios, tribunais. |
+| `acervo___enviar_feedback` | Avisa a equipe da Letra da Lei de uma lacuna, erro ou pedido. |
 
-Todas retornam `situacao` (vigência) e `is_truncated`, confira antes de citar.
+Os resultados trazem `situacao` (vigência) e `is_truncated`: confira antes de citar.
 
 ## Skills
 
@@ -31,12 +38,12 @@ Todas retornam `situacao` (vigência) e `is_truncated`, confira antes de citar.
 | `/letradalei:fundamentacao` | Estrutura a fundamentação de sentença/decisão com checagem do art. 489, § 1º do CPC. |
 | `/letradalei:analise` | Diagnostica a fase processual e redige a peça cabível (réplica, recursos, cumprimento, embargos, ações autônomas etc.). |
 
-As skills de redação produzem **rascunhos revisáveis**, não peças prontas: quem assina, decide estratégia e protocola é o(a) advogado(a) ou magistrado(a) habilitado(a). A peça é salva em `outputs/` e os pontos pendentes (`[VERIFICAR]`, `[CITAÇÃO PENDENTE]`, `[FORA DO CORPUS]` etc.) ficam em **vermelho e negrito** no `.docx`, aplicados por `scripts/colorir_marcadores.py` (requer `python-docx`: `pip install python-docx`).
+As skills de redação produzem **rascunhos revisáveis**, não peças prontas: quem assina, decide estratégia e protocola é o(a) advogado(a) ou magistrado(a) habilitado(a). A peça é salva em `outputs/` e os pontos pendentes (`[VERIFICAR]`, `[CITAÇÃO PENDENTE]`, `[FORA DO CORPUS]` etc.) ficam em **vermelho e negrito** no `.docx` (requer `python-docx`: `pip install python-docx`; sem ele, a minuta sai em Markdown).
 
 ## Quando usar / não usar
 
 - **Usar:** consultar o que a lei diz, localizar artigo/precedente, verificar uma citação, ou redigir uma peça com base legal verificada.
-- **Não usar:** aconselhamento jurídico ou prognóstico, o plugin recupera e estrutura fontes; a aplicação aos fatos é do(a) profissional habilitado(a). Legislação estadual/municipal e normas infralegais estão fora do acervo.
+- **Não usar:** aconselhamento jurídico ou prognóstico, o plugin recupera e estrutura fontes; a aplicação aos fatos é do(a) profissional habilitado(a).
 
 ### Links
 

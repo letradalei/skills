@@ -1,95 +1,91 @@
 ---
 name: pesquisa
-description: Pesquisa e cita legislação e jurisprudência brasileiras, com verificação de vigência e fontes verificáveis. Skill-base carregada pelas peças para qualquer busca jurídica.
+description: Pesquisa e cita legislação (federal, estadual, municipal e infralegal) e jurisprudência brasileiras, com verificação de vigência, observações editoriais e fontes verificáveis. Skill-base carregada pelas peças para qualquer busca jurídica.
 metadata:
-  version: "0.2.2"
+  version: "0.3.0"
 ---
 
 # Pesquisa Jurídica, Letra da Lei (MCP)
 
-Esta é a skill-base de toda consulta à lei e à jurisprudência brasileiras. Outras skills da Letra da Lei (petição inicial, contestação, fundamentação, análise processual) **carregam esta** para buscar e citar. Aqui ficam as ferramentas, os parâmetros, os campos retornados e as verificações obrigatórias antes de citar.
+Skill-base de toda consulta à lei e à jurisprudência brasileiras. As outras skills da Letra da Lei (petição inicial, contestação, fundamentação, análise processual) **carregam esta** para buscar e citar. Aqui ficam as ferramentas, os campos retornados e as verificações obrigatórias antes de citar.
 
 ## Pré-requisito
 
-O servidor MCP **`letradalei`** deve estar conectado (`https://mcp.letradalei.com/mcp`). Verifique antes de começar. Se não estiver, avise o usuário e pare, não responda de memória.
+O servidor MCP **`letradalei`** deve estar conectado (`https://mcp.letradalei.com/mcp`; login no primeiro uso). Verifique antes de começar. Se não estiver, avise o usuário e pare: não responda de memória.
 
 ## Quando usar
 
-- O usuário pergunta o que a lei brasileira diz sobre um tema.
-- É preciso localizar um artigo, código ou estatuto específico.
-- A pergunta envolve direitos, obrigações, prazos ou penalidades sob a lei federal.
-- É preciso jurisprudência federal (STF/STJ/TST/CARF) ou IRDRs estaduais (TJs).
-- Uma peça precisa de fundamentação verificada (esta skill é carregada por elas).
+- O usuário pergunta o que a lei brasileira diz sobre um tema, ou precisa localizar um artigo, código ou estatuto.
+- É preciso jurisprudência (súmulas, temas, IRDR/IAC, orientações jurisprudenciais, acórdãos) ou conferir se um precedente ainda vale.
+- Uma peça precisa de fundamentação verificada (as skills de redação carregam esta).
 
 ## Quando não usar
 
-- **Aconselhamento jurídico ou prognóstico**, esta skill recupera e cita fontes; quem aplica aos fatos é o(a) advogado(a) habilitado(a).
-- **Legislação estadual/municipal ou infralegal** (decretos, portarias, resoluções), fora do acervo; sinalize a lacuna.
+**Aconselhamento jurídico ou prognóstico.** Esta skill recupera e cita fontes; quem aplica aos fatos é o(a) advogado(a) habilitado(a).
 
 ## Regra absoluta
 
-**Pesquise primeiro, responda depois.** Nunca cite artigo ou precedente de memória, leis mudam (ex.: Lei 14.905/2024 alterou CC arts. 389 e 406) e a redação do modelo pode estar desatualizada ou simplesmente errada. Comece pelas ferramentas e fundamente a resposta no texto recuperado.
+**Pesquise primeiro, responda depois.** Nunca cite artigo ou precedente de memória: leis mudam (ex.: a Lei 14.905/2024 alterou os arts. 389 e 406 do CC) e a redação que o modelo conhece pode estar desatualizada ou errada. Fundamente a resposta no texto recuperado.
 
-## Ferramentas (grupo · operação)
+## Ferramentas
 
-| Operação | Ferramenta | Para quê |
-|---|---|---|
-| Descobrir cobertura / a sigla (`norma`) de uma lei | `acervo · listar` (`dominio: "legislacao"`) | sem `area` → índice de áreas; com `area` (slug, ou `"all"`) → leis daquela área |
-| Descobrir cobertura de jurisprudência | `acervo · listar` (`dominio: "jurisprudencia"` + `esfera`) | tribunais, tipos, eficácia, vocabulário de `area` |
-| Buscar artigo por tema | `legislacao-federal · buscar_artigos` | busca semântica de dispositivos |
-| Navegar a lei / relações de um artigo | `legislacao-federal · explorar_contexto` | sumário (um nível por vez) e `cita`/`citado_por`/`altera` |
-| Texto **integral** (não truncado) | `acervo · consultar` | confirmar verbatim antes de citar |
-| Jurisprudência federal, busca ampla | `jurisprudencia-federal · buscar_precedentes` | súmulas, temas, OJs, acórdãos, informativos |
-| Jurisprudência federal, só vinculantes | `jurisprudencia-federal · buscar_vinculantes` | SV, repercussão geral, repetitivos (art. 927 CPC) |
-| Jurisprudência estadual, IRDRs | `jurisprudencia-estadual · buscar_vinculantes` | IRDRs dos TJs |
-| Registrar falha do acervo | `acervo · reclame_aqui` | lacuna, erro factual, resultado irrelevante |
+Os nomes terminam assim, qualquer que seja o prefixo que o host acrescente.
 
-## Legislação, `legislacao-federal · buscar_artigos`
+| Para quê | Ferramenta |
+|---|---|
+| Lei federal (CF, emendas, leis, MPs, decretos) | `legislacao___buscar_federal` |
+| Resoluções, instruções normativas, portarias, regimentos e normas de agências e conselhos (CNJ, BCB, CMN, ANS, ANEEL, OAB, ...) | `legislacao___buscar_infralegal` (`autoridade` obrigatória) |
+| Lei estadual (constituições estaduais, RICMS, ...) | `legislacao___buscar_estadual` (`uf` obrigatória) |
+| Lei municipal | `legislacao___buscar_municipal` (`municipio` obrigatório) |
+| Jurisprudência federal: STF, STJ, TST, TSE, STM, TRFs, TRTs, TNU, TREs, TCU, CARF, CFOAB | `jurisprudencia___buscar_federal` |
+| Jurisprudência estadual: TJs, TJMs, Tribunais de Contas estaduais e municipais | `jurisprudencia___buscar_estadual` (`autoridade` obrigatória) |
+| Texto integral, observações e relações de um resultado, ou de um ato/precedente já conhecido | `acervo___consultar` |
+| Cobertura e valores dos filtros (`area`, `autoridade` infralegal, municípios) | `acervo___listar` |
+| Avisar a equipe de uma lacuna ou erro | `acervo___enviar_feedback` |
 
-**Parâmetros:** `query` (linguagem natural ou palavras-chave, PT; pode incluir o número do artigo), `norma` (sigla/slug opcional para restringir a uma lei: `CDC`, `CPC`, `CF-1988`, `Lei-8078-1990`), `area` (slugs separados por vírgula, opcional), `limit` (padrão 5, máx 10).
+**Escolha a ferramenta pela fonte da norma**, não pelo assunto: uma resolução do CNJ não está em `buscar_federal`, nem uma lei estadual.
 
-Não sabe a sigla da lei? Chame `acervo · listar` (`dominio: "legislacao"`) antes. Para um artigo já conhecido (norma + número), prefira `acervo · consultar`.
+## Buscar
 
-**Campos retornados:** `search_id`, `numero`, `citacao` (ex.: `"CDC, art. 14"`), `lei_slug`, `lei_titulo`, `texto`, `is_truncated`, `situacao` (`vigente`|`revogado`|`vetado`|`superada`), `score` (0–1; 1.0 = referência direta), `breadcrumb`, `section_id`, `source_url`.
+- `query` em português, linguagem natural ou palavras-chave; para jurisprudência estadual, o vocabulário de uma ementa. **Um tema jurídico por chamada**: para vários temas, várias chamadas.
+- Filtros úteis: `norma` (sigla ou slug: `CDC`, `CF-1988`, `Lei-8078-1990`; descubra em `acervo___listar`), `area`, `tipo`, `autoridade`, `limit` (padrão 5, máx. 10).
+- **Data dos fatos:** quando o caso se passou numa data certa (contrato, fato, averbação), informe `data_referencia` (AAAA-MM-DD). `criterio: "vigente"` devolve o texto em vigor na data; `"com_efeitos"` o texto que regia os fatos. Sem ela, vem a redação atual, que pode não ser a aplicável ao caso. Atos infralegais e leis estaduais só têm histórico quando carregado: a resposta avisa.
+- Jurisprudência federal sem `autoridade` busca só STF e STJ: informe o tribunal quando for outro. Para só os precedentes vinculantes (art. 927 do CPC), use `somente_vinculantes: true`; na busca ampla eles já vêm marcados com `vinculante: true`.
+- Precedentes não vigentes ficam de fora; `incluir_nao_vigentes: true` os traz (nunca para citar como vigentes).
 
-## Navegar a estrutura da lei e as citações, `legislacao-federal · explorar_contexto`
+**Campos de um resultado de legislação:** `search_id`, `citacao` (ex.: `"CDC, art. 14"`), `norma_slug`, `norma_titulo`, `numero`, `texto`, `is_truncated`, `situacao`, `vigente_desde`, `breadcrumb`, `source_url`, `score` (0–1; ~0,5–0,6 é correspondência fraca: leia e avalie). **De jurisprudência:** `search_id`, `citacao`, `autoridade`, `tipo`, `vinculante`, `situacao`, `enunciado`, `data_julgamento`, `orgao_julgador`, `relator`, `numero_processo`, `source_url` (quando houver).
 
-Às vezes um artigo só faz sentido com o que está em volta. Use `explorar_contexto` para **puxar mais contexto** sem novas buscas semânticas, vale a pena quando o artigo remete a outros, abre um capítulo, ou pode ter sido alterado:
+## Texto integral, observações e relações: `acervo___consultar`
 
-- **Artigos vizinhos:** informe `norma` + `section_id` (de um resultado de `buscar_artigos`) para listar os artigos da mesma seção e subir/descer no sumário um nível por vez (`parent_id`). Bom para ler o instituto inteiro, não só o artigo isolado.
-- **Relações de um artigo:** informe o `search_id` para ver o que ele `cita`, é `citado_por` e o que o `altera`, útil para trazer dispositivos correlatos ou conferir alterações. Filtre com `direction` (`cita`/`citado_por`).
-- **Limite:** as relações vêm das remissões explícitas e alterações do texto oficial, **não** são exaustivas das remissões em prosa ("na forma do art. X"). `relacoes` vazio não significa ausência de citações; para as remissões textuais, leia o teor integral com `acervo · consultar`.
+Devolve o texto **não truncado** (até 5 registros por chamada; o excedente volta em `omitidos`; artigo muito longo vem em partes: continue com `texto_offset`).
 
-## Jurisprudência
+- Legislação: `search_ids` (de uma busca, podem ser de leis diferentes) **ou** `norma` + `numeros` (até 5 artigos da mesma norma). Para infralegal, `esfera: "infralegal"` e a `norma` começa pelo órgão (`CNJ Resolução 345/2020`); estadual, `esfera: "estadual"` com a UF (`SP Lei 10.261/1968`); municipal, `esfera: "municipal"` com `municipio`.
+- Jurisprudência: `esfera` (`federal` ou `estadual`) + `search_ids` **ou** `citacao` (`STF SV 11`, `STJ Tema 69`, `STJ Súmula 7`, `TST OJ 191`, `STJ REsp 1782418`). Devolve o registro **mesmo se não vigente**: confira `situacao`.
+- **Observações** (`observacoes`; nas buscas só aparece `tem_observacoes: true`, ou o texto com `incluir_observacoes: true`): notas editoriais com ressalvas, alcance e vigência. **Leia antes de citar.**
+- **Relações** (grupos `legislacao` e `jurisprudencia`, cada item com `citacao`, `search_id`, `situacao` e `comentario`): o que o dispositivo ou precedente cita, quem o aplica, **distingue**, supera ou altera. As relações com comentário também vêm nas buscas. Para um grupo específico, `relacao_tipo` (+ `relacoes_offset`/`relacoes_limit`). As relações não são exaustivas: a ausência de uma relação não prova a ausência de remissão; o teor integral é que confirma.
 
-- **Federal (STF/STJ/TST/CARF):** `jurisprudencia-federal · buscar_precedentes` (amplo) ou `buscar_vinculantes` (só art. 927 CPC). Filtre por `autoridade` (`STF`,`STJ`,`TST`,`CARF`, vírgula para vários), `tipo`, `eficacia`.
-- **Estadual (IRDRs dos TJs):** `jurisprudencia-estadual · buscar_vinculantes`, ferramenta distinta, com `localidade` **obrigatório** (UF, ex.: `"SP"`; ou `"BR"` para busca nacional). Um IRDR vincula apenas na UF que o decidiu.
+## Situação
 
-**Eficácia (campo `eficacia`):** `vinculante` (observância obrigatória, art. 927 CPC) · `obrigatoria` (forte deferência, ex.: súmulas comuns) · `persuasiva` (subsídio). `score` baixo (~0.5–0.6) pode indicar correspondência fraca, leia o enunciado e avalie.
-
-## Texto integral, `acervo · consultar`
-
-Retorna o texto **não truncado** (até 5 registros por chamada; o excedente volta em `omitidos`).
-
-- `dominio: "legislacao"`: `search_ids` (handles de uma busca, podem cruzar leis) **ou** `norma` + `numeros` (até 5 artigos da MESMA lei).
-- `dominio: "jurisprudencia"` + `esfera` (`"federal"`/`"estadual"`): `search_ids` **ou** uma `citacao` conhecida (ex.: `"STF SV 11"`, `"STJ Tema 69"`, `"TST OJ 191"`, `"TJAM IRDR Tema 5"`). Retorna o registro **mesmo se não vigente**, confira `situacao`.
+- Legislação: `vigente`; qualquer outra (revogado, vetado, superado) nunca como vigente.
+- Jurisprudência: `vigente`; `parcial` (julgado, com recurso pendente: a tese já se aplica, mas pode mudar); `parcialmente_cancelada` / `parcialmente_superada` (veja em `observacoes` quais itens seguem valendo); `pendente` e `nao_admitido` (sem tese firmada); `cancelada`, `revogada`, `superada`, `prejudicada` e `rejeitada` (não cite como autoridade).
 
 ## Verificações obrigatórias antes de citar
 
-1. **Vigência:** confira `situacao`. Só `vigente` é citado sem ressalva; `revogado`/`vetado`/`superada` nunca como vigente.
-2. **Texto integral:** se `is_truncated: true`, chame `acervo · consultar` e cite a partir do texto não truncado, nunca do truncado.
-3. **Handle de verificação:** legislação precisa de `citacao` + `source_url`; jurisprudência precisa de `search_id` + `eficacia`. Sem isso, não cite.
+1. **Vigência:** confira `situacao`. Só `vigente` é citado sem ressalva.
+2. **Texto integral:** se `is_truncated: true`, chame `acervo___consultar` e cite a partir do texto não truncado.
+3. **Observações e relações:** se há `tem_observacoes`, leia-as; num precedente, veja se há relação de `distinguido_por` ou de superação que afete a tese que você vai usar.
+4. **Handle de verificação:** legislação precisa de `citacao` + `source_url`; jurisprudência precisa de `citacao` + `search_id`. Sem isso, não cite.
+5. **Data:** se o caso tem data certa, a redação citada é a daquela data (`data_referencia`), não a de hoje.
 
-## Lacunas, `acervo · reclame_aqui`
+## Cobertura e lacunas
 
-Quando a busca vier vazia, contraditória ou irrelevante: **registre** com `category` (`gap` | `inconsistencia` | `erro_factual` | `resultado_irrelevante` | `cobertura_ausente` | `outro`) + `description` específica + `context` (a consulta e os resultados). É esperado pela equipe da Letra da Lei e melhora o acervo, não é opcional quando há lacuna real. Depois, diga ao usuário, de forma explícita, o que não está coberto e onde procurar.
+- Quando a consulta está fora da cobertura, a resposta traz `fora_de_cobertura` (órgão, UF ou município não indexado; ou nada relevante) **em vez** do resultado mais próximo. Diga ao usuário o que não está coberto; **nunca** use o ato de outro órgão, estado ou município como se fosse o pedido.
+- Vazio não é prova de inexistência: confira a sigla em `acervo___listar` e reformule uma vez antes de concluir.
+- Busca vazia, contraditória ou irrelevante: registre com `acervo___enviar_feedback` (`category`: `gap`, `inconsistencia`, `erro_factual`, `resultado_irrelevante`, `feature_request` ou `outro`; `description` específica; `context` com a consulta e os resultados). É esperado pela equipe e melhora o acervo. Depois, diga ao usuário, de forma explícita, o que não está coberto e onde procurar.
 
-## Como apresentar / citar
+## Como apresentar e citar
 
-- Cite a lei pela `citacao` + `source_url` (verificável no Planalto). Para jurisprudência, identifique `autoridade`, `tipo`, `search_id` e `eficacia`.
-- Cole o `texto` verbatim, não parafraseie texto de lei/enunciado.
-- Distinga o texto da fonte da sua própria síntese. Não apresente informação como aconselhamento jurídico.
-
-## Idioma
-
-Responda no idioma do usuário. Ao citar, preserve o português original do texto legal; traduza apenas se o usuário estiver em outro idioma.
+- Lei: `citacao` + `source_url`. Jurisprudência: `citacao`, `autoridade`, `tipo`, `search_id` e, se for o caso, `vinculante`.
+- Cole o `texto` ou o `enunciado` verbatim; não parafraseie texto de lei ou de enunciado. Distinga o texto da fonte da sua própria síntese.
+- Não apresente informação como aconselhamento jurídico.
+- Responda no idioma do usuário; preserve o português original do texto legal.

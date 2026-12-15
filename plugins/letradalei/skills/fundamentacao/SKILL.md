@@ -15,17 +15,17 @@ O que resolve bem: o risco de anulação por falta de fundamentação (CPC art. 
 
 O que **não** resolve:
 - **Convicção judicial.** A skill propõe; o(a) juiz(a) decide. Cada bloco de mérito leva `[CONVICÇÃO JUDICIAL, confirmar ou substituir]`.
-- **Jurisprudência fora do MCP.** O MCP cobre legislação federal e jurisprudência federal (STF/STJ/TST/CARF) + IRDRs estaduais. O que não for encontrado fica `[JURISPRUDÊNCIA NÃO VERIFICADA VIA MCP, conferir manualmente no STJ/STF/tribunal]`.
-- **Política de uso de IA no Judiciário.** Resoluções do CNJ e atos do tribunal local estão **fora do corpus**; consulte-os antes de usar IA na atividade-fim.
+- **Jurisprudência fora do MCP.** O MCP cobre jurisprudência federal e estadual, mas nem todo precedente está indexado. O que a busca não devolver fica `[JURISPRUDÊNCIA NÃO VERIFICADA VIA MCP, conferir manualmente no STJ/STF/tribunal]`.
+- **Política de uso de IA no Judiciário.** As resoluções do CNJ se buscam em `legislacao___buscar_infralegal` (`autoridade: "CNJ"`); atos do tribunal local podem não estar indexados. Consulte-os antes de usar IA na atividade-fim.
 
 ## Contratos compartilhados (leia antes de redigir)
 
 - **`letradalei:pesquisa`** — como buscar e verificar lei e jurisprudência no MCP (ferramentas, parâmetros, vigência, texto integral). Nenhuma citação vem de memória: decisão que cita artigo inexistente é embargo declaratório certo, e em casos sérios, cassação.
 - **`../_shared/intake.md`** — disciplina de entrevista (em blocos de até 4 perguntas/rodada), protocolo "Informar manualmente" e fallback não-interativo.
-- **`../_shared/citacao-e-formato.md`** — regras de verificação (vigência, `source_url`, `eficacia`, truncamento) e o bloco de citação padrão. **Especificidades desta minuta:** (a) a transcrição de dispositivo na fundamentação vai **entre aspas** (estilo próprio desta skill, distinto das peças de parte); (b) ao citar precedente, identifique os **fundamentos determinantes** e demonstre a adequação ao caso (exigência do art. 489, § 1º, V).
+- **`../_shared/citacao-e-formato.md`** — regras de verificação (vigência, `source_url`, `vinculante`, observações, truncamento) e o bloco de citação padrão. **Especificidades desta minuta:** (a) a transcrição de dispositivo na fundamentação vai **entre aspas** (estilo próprio desta skill, distinto das peças de parte); (b) ao citar precedente, identifique os **fundamentos determinantes** e demonstre a adequação ao caso (exigência do art. 489, § 1º, V).
 - **`../_shared/saida.md`** — mecânica de saída (dois arquivos, `montar_docx.py`, `colorir_marcadores.py`). O aviso ao usuário e o `NOTAS.md` desta minuta são os do Passo 6 (orientados à **publicação**, não ao protocolo).
 
-Regras desta decisão, além da `pesquisa`: `situacao` ≠ `vigente` → `[VERIFICAR VIGÊNCIA, situação: <X>]`; norma estadual, regimento interno, resolução de CNJ/CNMP → `[FORA DO CORPUS]`; busca vazia/contraditória → registre via `acervo · reclame_aqui` antes de seguir.
+Regras desta decisão, além da `pesquisa`: `situacao` ≠ `vigente` → `[VERIFICAR VIGÊNCIA, situação: <X>]`; norma estadual, regimento interno, resolução de CNJ/CNMP se buscam (`legislacao___buscar_estadual` / `_infralegal`) e só o que a busca não devolve vira `[FORA DO CORPUS]`; busca vazia/contraditória → registre via `acervo___enviar_feedback` antes de seguir.
 
 ## Fluxo
 
@@ -221,7 +221,7 @@ Mecânica em `../_shared/saida.md` (dois arquivos, `montar_docx.py`, `colorir_ma
 > Os trechos marcados em vermelho na minuta indicam pontos que exigem decisão ou conferência do(a) magistrado(a) antes de publicar. Revise cada marcador:
 > - `[CONVICÇÃO JUDICIAL, confirmar ou substituir]`, bloco de mérito que exige convicção pessoal do(a) juiz(a); substituir pelo texto definitivo
 > - `[JURISPRUDÊNCIA NÃO VERIFICADA VIA MCP]`, súmula ou precedente a confirmar manualmente no STJ/STF/tribunal
-> - `[FORA DO CORPUS]`, norma estadual, regimental ou resolução do CNJ; verificar na fonte local
+> - `[FORA DO CORPUS]`, norma que a busca não devolveu (ex.: ato do tribunal local); verificar na fonte local
 > - `[A REVISAR]`, ponto sinalizado durante a redação que precisa de atenção
 >
 > Nenhum desses marcadores pode permanecer na decisão no momento da publicação.
@@ -246,7 +246,7 @@ Mecânica em `../_shared/saida.md` (dois arquivos, `montar_docx.py`, `colorir_ma
 - VI: OK
 
 ### Dispositivos citados (todos verificados via MCP)
-- [lei_slug]-[Art-N], [source_url]
+- [norma_slug]-[Art-N], [source_url]
 
 ### Marcadores que exigem decisão judicial
 - `[CONVICÇÃO JUDICIAL, confirmar ou substituir]`, N

@@ -57,7 +57,7 @@ com fundamento nos arts. 976 a 987 do CPC, pelos fundamentos a seguir.
 I, DO CABIMENTO, DOS PRESSUPOSTOS (art. 976)
 
     [texto literal do art. 976, incisos I e II, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 I.1, Da efetiva repetição de processos (art. 976, I)
 
@@ -103,7 +103,7 @@ II, DA QUESTÃO DE DIREITO, FUNDAMENTO JURÍDICO
 legais pertinentes:]
 
     [texto literal do dispositivo legal controverso via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: [lei_slug]
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: [norma_slug]
 
 [Explicar a controvérsia: quais interpretações divergentes estão em disputa;
 qual é a tese que o requerente sustenta como correta; por que a tese correta
@@ -112,7 +112,7 @@ qual é a tese que o requerente sustenta como correta; por que a tese correta
 III, DA LEGITIMIDADE (art. 977)
 
     [texto literal do art. 977 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 O(a) requerente é [parte no processo nº [...] / Ministério Público / Defensoria
 Pública], com legitimidade para suscitar o IRDR nos termos do art. 977, inciso
@@ -125,12 +125,12 @@ pendentes que versem sobre a mesma questão na área de jurisdição deste tribu
 nos termos do art. 982, I, do CPC:
 
     [texto literal do art. 982, inciso I, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 O julgamento deverá ocorrer no prazo de 1 ano (art. 980):
 
     [texto literal do art. 980 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 V, DA TESE JURÍDICA A SER FIXADA
 
@@ -144,7 +144,7 @@ A adoção dessa tese promoverá a isonomia e a segurança jurídica nos termos 
 art. 985 do CPC:
 
     [texto literal do art. 985 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 VI, DOS PEDIDOS
 

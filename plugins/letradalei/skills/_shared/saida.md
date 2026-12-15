@@ -23,7 +23,7 @@ doc = nova_peca()
 titulo(doc, "AÇÃO DE INDENIZAÇÃO POR DANOS MORAIS")
 paragrafo(doc, "I, DOS FATOS", negrito=True)
 paragrafo(doc, "No dia [VERIFICAR: data], a parte autora ...")
-bloco_citacao(doc, "Art. 14. ...", "Fonte: CDC, art. 14 | <source_url> | situação: vigente | lei: Lei-8078-1990")
+bloco_citacao(doc, "Art. 14. ...", "Fonte: CDC, art. 14 | <source_url> | situação: vigente | norma: Lei-8078-1990")
 salvar(doc, "outputs/<tipo>-<slug>-<AAAA-MM-DD>.docx")
 ```
 
@@ -45,7 +45,7 @@ O script sobrescreve o arquivo e só toca marcadores de revisão (deixa placehol
 > Os trechos em vermelho indicam pontos que o(a) advogado(a) precisa resolver antes de assinar e protocolar:
 > - `[VERIFICAR: ...]` — dado não confirmado, presumido ou ausente
 > - `[CITAÇÃO PENDENTE]` — dispositivo não localizado via MCP; inserir manualmente com fonte verificada
-> - `[FORA DO CORPUS]` — norma estadual/municipal ou tabela do tribunal; conferir na fonte local
+> - `[FORA DO CORPUS]` — matéria que a busca não cobre (ex.: tabela de custas, ato do tribunal local, município não indexado); conferir na fonte local
 > - `[JURISPRUDÊNCIA, a ser inserida pelo(a) advogado(a)]` — espaço para súmula/julgado a critério do(a) advogado(a)
 > - `[JURISPRUDÊNCIA PERSUASIVA, ...]` — precedente persuasivo; revisar a pertinência ao caso antes do protocolo
 > - `[DOC. A NUMERAR]` — documento referenciado sem número; numerar ao juntar
@@ -69,7 +69,7 @@ O script sobrescreve o arquivo e só toca marcadores de revisão (deixa placehol
 - `[JURISPRUDÊNCIA, ...]`, N
 
 ### Dispositivos citados (todos verificados via MCP)
-- [lei_slug]-[Art-N], [source_url]
+- [norma_slug]-[Art-N], [source_url]
 
 ### Pontos abertos para o(a) advogado(a)
 - [premissas a confirmar; decisões estratégicas que a skill não toma]
