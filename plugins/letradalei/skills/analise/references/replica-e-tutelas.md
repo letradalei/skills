@@ -30,7 +30,7 @@ I, DAS PRELIMINARES ARGUIDAS PELA DEFESA   (omitir se não houver)
 I.1, [Preliminar arguida, refutação com texto literal via MCP + subsunção ao caso]
 
     [texto literal do art. 337, [inciso], do CPC via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Aplicação ao caso. Por que a preliminar não se sustenta.]
 
@@ -43,7 +43,7 @@ o usuário não numerou os documentos.]
 III, DOS DOCUMENTOS NOVOS  (se aplicável, buscar art. 435 via MCP)
 
     [texto literal do art. 435 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Justificar tempestividade ou razão de terem surgido após a inicial.]
 
@@ -93,7 +93,7 @@ em face de [NOME DO RÉU], [qualificação completa], com fundamento no art. 303
 do Código de Processo Civil:
 
     [texto literal do art. 303, caput, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 pelos fundamentos a seguir.
 
@@ -122,7 +122,7 @@ será aditada no prazo legal para apresentação plena da argumentação e docum
 (art. 303, §1º, I):
 
     [texto literal do art. 303, §1º, I, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 III, DOS PEDIDOS
 
@@ -187,7 +187,7 @@ em face de [NOME DO REQUERIDO], [qualificação completa], com fundamento no
 art. 305 do Código de Processo Civil:
 
     [texto literal do art. 305 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 pelos fundamentos a seguir.
 
@@ -228,14 +228,14 @@ Requer o(a) requerente:
      no prazo de 5 dias (art. 306 do CPC):
 
     [texto literal do art. 306 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
   c) ao final, a procedência do pedido e a manutenção da medida cautelar até
      o julgamento do pedido principal, que será formulado nos mesmos autos no
      prazo de 30 dias contados da efetivação da cautelar (art. 308 do CPC):
 
     [texto literal do art. 308, caput, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 ⚠️ [VERIFICAR: lembrar o(a) advogado(a) que o pedido principal deve ser
 formulado nos mesmos autos em 30 dias após a efetivação da cautelar (art. 308).

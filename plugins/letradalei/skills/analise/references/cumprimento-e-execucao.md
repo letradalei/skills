@@ -35,7 +35,7 @@ A sentença transitou em julgado em [data] (certidão, doc. [X]).
 Nos termos do art. 523 do CPC:
 
     [texto literal do art. 523 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 II, DO VALOR ATUALIZADO
 
@@ -56,7 +56,7 @@ III, DA MULTA E DOS HONORÁRIOS DE CUMPRIMENTO
 Não tendo ocorrido pagamento espontâneo no prazo de 15 dias:
 
     [texto literal do art. 523, §1º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 IV, DOS PEDIDOS
 
@@ -92,7 +92,7 @@ Termos em que pede deferimento.
 com fundamento no art. 536 do CPC:
 
     [texto literal do art. 536 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 I, DA OBRIGAÇÃO E DO INADIMPLEMENTO
 
@@ -102,7 +102,7 @@ cumpriu até a presente data, conforme comprovam os docs. [X].]
 II, DAS ASTREINTES  (art. 536, §1º)
 
     [texto literal do art. 536, §1º, e art. 537 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Propor valor das astreintes com critério fundamentado.]
 
@@ -154,7 +154,7 @@ vem apresentar, no prazo legal, a presente
 com fundamento no art. 525 do Código de Processo Civil:
 
     [texto literal do art. 525, caput, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 I, DA TEMPESTIVIDADE
 
@@ -167,7 +167,7 @@ são [FORA DO CORPUS].]
 II, DAS MATÉRIAS DA IMPUGNAÇÃO (art. 525, §1º)
 
     [texto literal do art. 525, §1º, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 II.1, [MATÉRIA DO INCISO X, ex.: Do excesso de execução (art. 525, §1º, V)]
 
@@ -185,12 +185,12 @@ A obrigação restou extinta por [pagamento / novação / prescrição superveni
 ocorrido(a) em [data], conforme comprovam os docs. [X] e [Y] (art. 525, §1º, VII).
 
     [texto literal do art. 525, §1º, VII via MCP]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 III, DO EFEITO SUSPENSIVO   (art. 525, §6º, omitir se não requerido)
 
     [texto literal do art. 525, §6º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 O juízo está garantido por [penhora / caução / depósito] suficiente (doc. [X]).
 Os fundamentos da impugnação são relevantes e o prosseguimento da execução é
@@ -254,7 +254,7 @@ oferecer os presentes
 com fundamento no art. 914 c/c arts. 915 e 917 do CPC:
 
     [texto literal do art. 914 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 I, DA TEMPESTIVIDADE (art. 915)
 
@@ -262,7 +262,7 @@ A citação do(a) executado(a) foi juntada aos autos em [data]. O prazo de 15 di
 para embargar tem início em [data+1] e vencimento em [data]:
 
     [texto literal do art. 915, caput, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 [VERIFICAR: data-limite exata, feriados forenses são [FORA DO CORPUS]. Confirmar
 que não se aplica o prazo em dobro do art. 229 (art. 915, §3º veda expressamente).]
@@ -276,7 +276,7 @@ R$ [...]. [Resumir o que está sendo executado, 1-2 parágrafos.]
 III, DAS MATÉRIAS DOS EMBARGOS (art. 917)
 
     [texto literal do art. 917, caput e incisos aplicáveis, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 III.1, [MATÉRIA DO INCISO X, ex.: Da inexequibilidade do título (art. 917, I)]
 
@@ -298,7 +298,7 @@ Buscar os dispositivos do CC ou lei especial aplicável via MCP.]
 IV, DO PEDIDO DE EFEITO SUSPENSIVO   (art. 919, §1º, omitir se não requerido)
 
     [texto literal do art. 919, §1º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 A execução encontra-se garantida por [penhora / depósito / caução] nos termos
 do doc. [X]. Os requisitos da tutela provisória estão presentes: probabilidade
@@ -351,7 +351,7 @@ Matérias típicas admitidas: nulidade absoluta da execução (art. 803 do CPC),
 O parágrafo único do art. 803 é a base legal mais sólida para requerer o reconhecimento de nulidades da execução independentemente de embargos, e portanto independentemente de penhora:
 
     Art. 803. [...] Parágrafo único. A nulidade de que cuida este artigo será pronunciada pelo juiz, de ofício ou a requerimento da parte, independentemente de embargos à execução.
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 Para matérias além das nulidades do art. 803 (ex.: prescrição), a âncora é exclusivamente a construção pretoriana, marcador obrigatório.
 
@@ -392,7 +392,7 @@ A matéria ora arguida é de **ordem pública**, conhecível de ofício pelo ju�
 ,  sem necessidade de dilação probatória:
 
     [texto literal do art. 803, parágrafo único, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 II, DA [MATÉRIA DE ORDEM PÚBLICA ARGUIDA]
 
@@ -404,7 +404,7 @@ aplicável é de [N] anos (art. [X] do [CC/lei especial], buscar via MCP). Trans
 o prazo sem interrupção:
 
     [texto literal do dispositivo de prescrição via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: [lei_slug]
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: [norma_slug]
 
 [Demonstrar: data do vencimento da obrigação + ausência de causa interruptiva
 + data do ajuizamento = prescrição consumada. Documentar com o próprio título.]
@@ -415,7 +415,7 @@ O título apresentado não corresponde a obrigação certa, líquida e exigível
 não implementada; ausência de data de vencimento.]
 
     [texto literal do art. 803, I, via MCP]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 [Se ilegitimidade passiva:]
 O(a) executado(a) não é parte na relação obrigacional que deu origem ao título.
@@ -437,7 +437,7 @@ Requer o(a) executado(a) que Vossa Excelência:
   b) declare extinta a execução nos termos do art. 924 do CPC:
 
     [texto literal do art. 924, inciso aplicável, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
   [ou, se nulidade sem extinção total:]
   b) declare a nulidade [parcial/total] da execução e determine [a medida adequada],

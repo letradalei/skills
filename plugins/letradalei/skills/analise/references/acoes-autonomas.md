@@ -61,7 +61,7 @@ A presente reclamação é cabível com fundamento no art. 988, inciso [I/II/III
 do CPC:
 
     [texto literal do art. 988, caput e inciso aplicável, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Identificar com precisão o inciso e por que ele se aplica.]
 
@@ -85,7 +85,7 @@ III, DO ATO RECLAMADO
 IV, DA ADERÊNCIA ESTRITA (art. 988, §4º)
 
     [texto literal do art. 988, §4º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Demonstrar ponto a ponto a identidade entre o caso e o paradigma, por que o
 ato reclamado [usurpou a competência / desautorou a decisão / contrariou a súmula
@@ -101,7 +101,7 @@ nos termos do art. 988, §5º, II.
 VI, DO PEDIDO LIMINAR DE SUSPENSÃO   (art. 989, II, omitir se não houver urgência)
 
     [texto literal do art. 989, II via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Demonstrar o risco de dano irreparável que justifica a suspensão liminar do
 ato/processo.]
@@ -119,7 +119,7 @@ Requer o(a) Reclamante:
      (art. 992):
 
     [texto literal do art. 992 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 Instrui esta reclamação a prova documental anexa (art. 988, §2º): [listar docs].
 
@@ -194,7 +194,7 @@ A decisão rescindenda transitou em julgado em [data] (certidão, doc. [X]).
 O prazo decadencial é de 2 anos (art. 975 do CPC):
 
     [texto literal do art. 975 (caput e §§ aplicáveis) via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Se inciso VII, prova nova:] O termo inicial é a data da descoberta da prova
 ([data]), observado o teto de 5 anos (art. 975, §2º).
@@ -215,7 +215,7 @@ O(a) Autor(a) é [parte vencida / terceiro juridicamente interessado / Ministér
 Público], com legitimidade nos termos do art. 967, inciso [...]:
 
     [texto literal do art. 967, inciso aplicável, via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 IV, DO DEPÓSITO DE 5% (art. 968, II)   [ou: DA ISENÇÃO DE DEPÓSITO]
 
@@ -224,7 +224,7 @@ IV, DO DEPÓSITO DE 5% (art. 968, II)   [ou: DA ISENÇÃO DE DEPÓSITO]
 do tribunal; limite de 1.000 salários mínimos, art. 968, §2º].
 
     [texto literal do art. 968, II e §1º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Se isento:] O(a) Autor(a) é isento(a) do depósito, por ser [União/Estado/
 Município/autarquia/MP/Defensoria/beneficiário de gratuidade] (art. 968, §1º).
@@ -242,7 +242,7 @@ VI, DO JUÍZO RESCINDENS, DO FUNDAMENTO DA RESCISÃO
 VI.[A], DA [HIPÓTESE DO ART. 966, INCISO X]
 
     [texto literal do art. 966, inciso aplicável (e §§ 1º/5º/6º se cabível) via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [Demonstrar a configuração da hipótese:
  - inciso II → impedimento/incompetência absoluta concreta;
@@ -265,12 +265,12 @@ termos do art. 968, I, do CPC, para que o Tribunal decida [o que deve ser
 decidido no lugar da decisão rescindida].
 
     [texto literal do art. 968, I via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 VIII, DA TUTELA PROVISÓRIA   (art. 969, omitir se não houver urgência)
 
     [texto literal do art. 969 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: Lei-13105-2015
 
 [A propositura não impede o cumprimento da decisão rescindenda; requerer tutela
 provisória para suspendê-lo, demonstrando probabilidade do direito e perigo de dano.]
@@ -332,7 +332,7 @@ em face de [NOME DO OPOSTO 1, autor originário] e [NOME DO OPOSTO 2 ,
 réu originário], com fundamento nos arts. 682 a 686 do Código de Processo Civil:
 
     [texto literal do art. 682 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 pelos fundamentos a seguir.
 
@@ -352,7 +352,7 @@ e os opostos serão citados na pessoa de seus advogados para contestar em
 prazo comum de 15 dias:
 
     [texto literal do art. 683 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 II, DOS FATOS
 
@@ -368,7 +368,7 @@ dispositivos aplicáveis (ex.: CC arts. de propriedade, posse, contrato,
 etc.). Estrutura padrão: texto literal via MCP + subsunção ao caso.]
 
     [texto literal do dispositivo legal aplicável via MCP]
-    Fonte: [citacao] | [source_url] | situação: [situacao] | lei: [lei_slug]
+    Fonte: [citacao] | [source_url] | situação: [situacao] | norma: [norma_slug]
 
 [Aplicação ao caso: demonstrar que o opoente é o verdadeiro titular do
 direito ou proprietário da coisa. 2-4 parágrafos.]
@@ -384,7 +384,7 @@ Requer o(a) opoente:
   c) ao final, o julgamento da oposição em primeiro lugar (art. 686 do CPC):
 
     [texto literal do art. 686 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
   d) a procedência da oposição para declarar que a coisa/o direito disputado
      nos autos pertence ao(à) opoente, e não a nenhum dos opostos;
@@ -451,7 +451,7 @@ profissão, RG, CPF, endereço], por seu(sua) advogado(a) infra-assinado(a)
 com fundamento nos arts. 674 a 681 do Código de Processo Civil:
 
     [texto literal do art. 674, caput e §§1º-2º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 pelos fundamentos a seguir.
 
@@ -467,7 +467,7 @@ inciso [I/II/III/IV], é considerado(a) terceiro(a) para fins dos presentes emba
 I.2, Da tempestividade (art. 675)
 
     [texto literal do art. 675 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 [Fase de conhecimento:] A sentença no processo principal ainda não transitou em
 julgado, embargos tempestivos.
@@ -481,7 +481,7 @@ embargos são inadmissíveis.]
 II, DO DOMÍNIO / DA POSSE, PROVA SUMÁRIA (art. 677)
 
     [texto literal do art. 677, caput e §§ aplicáveis via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 O(a) embargante é [proprietário(a) / possuidor(a)] do bem descrito no auto de
 [penhora / arresto / apreensão] (doc. [X]), conforme comprovam:
@@ -501,7 +501,7 @@ O(a) embargante adquiriu o bem em [data], de boa-fé, antes de qualquer averbaç
 de constrição ou de fraude à execução nos termos do art. 792 do CPC:
 
     [texto literal do art. 792 via MCP]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 [Demonstrar: (a) a averbação ou ciência da execução é posterior à aquisição; ou
 (b) o bem não estava sujeito a registro e o embargante adotou as cautelas do art.
@@ -516,7 +516,7 @@ posse do(a) embargante porque [demonstrar a incompatibilidade].
 IV, DO PEDIDO LIMINAR DE SUSPENSÃO DA CONSTRIÇÃO (art. 678)
 
     [texto literal do art. 678 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
 O domínio/a posse está suficientemente comprovado(a) pelos documentos acima.
 Requer o(a) embargante a suspensão liminar da constrição sobre o bem [descrever],
@@ -534,7 +534,7 @@ Requer o(a) embargante:
   d) ao final, o acolhimento dos embargos para, nos termos do art. 681 do CPC:
 
     [texto literal do art. 681 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | lei: Lei-13105-2015
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm | situação: [situacao] | norma: Lei-13105-2015
 
      cancelar o ato de constrição judicial indevida e reconhecer o [domínio /
      manutenção da posse / reintegração definitiva] do bem ao(à) embargante;
@@ -566,7 +566,7 @@ Termos em que pede deferimento.
 | Base legal | Hipótese de aplicação | Corpus MCP |
 |---|---|---|
 | **Lei 12.016/2009, art. 15** | Liminar ou sentença em **mandado de segurança** | ✅ No corpus |
-| **Lei 8.437/1992, art. 4** | Liminar ou sentença em **qualquer outra ação** contra o Poder Público (ação cautelar, tutela de urgência, ACP, ação ordinária) | ❌ [FORA DO CORPUS] |
+| **Lei 8.437/1992, art. 4** | Liminar ou sentença em **qualquer outra ação** contra o Poder Público (ação cautelar, tutela de urgência, ACP, ação ordinária) | ✅ no acervo (leia a observação sobre a redação dada por MP não convertida) |
 
 Usar sempre o artigo correto conforme a natureza da ação em que foi concedida a decisão a suspender. Em caso de dúvida, fundamentar nas duas bases.
 
@@ -600,17 +600,14 @@ com fundamento no art. 15 da Lei nº 12.016/2009 [e/ou no art. 4º da Lei nº
 8.437/1992, se a ação não for mandado de segurança]:
 
     [texto literal do art. 15 da Lei 12.016/2009 via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm | situação: [situacao] | lei: Lei-12016-2009
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm | situação: [situacao] | norma: Lei-12016-2009
 
 [Se a decisão impugnada não é de MS:]
-    [FORA DO CORPUS: art. 4º da Lei nº 8.437/1992, verificar texto atual. Transcrever
-    manualmente antes do protocolo. Fundamento: "Para evitar grave lesão à ordem, à saúde,
-    à segurança e à economia públicas, o presidente do Tribunal ao qual couber o
-    conhecimento do respectivo recurso poderá, a requerimento do Ministério Público ou
-    da pessoa jurídica de direito público interessada, e sem prejuízo do disposto no
-    art. 5º, nº II, desta Lei, suspender a execução da liminar nas ações movidas contra
-    o Poder Público ou seus agentes a que se refere o art. 1º desta Lei", confirmar
-    redação atual.]
+    [texto literal do art. 4º da Lei 8.437/1992 retornado pelo MCP (`Lei-8437-1992`, via
+    `acervo___consultar`), sem aspas, recuado, justificado, fonte menor. Leia a observação do
+    artigo: a redação vigente vem de medida provisória (MP 2.180-35/2001) que pode não ter
+    sido convertida; cite-a com essa ressalva, nunca de memória.]
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/leis/l8437.htm | situação: [situacao] | norma: Lei-8437-1992
 
 pelos fundamentos a seguir.
 
@@ -629,7 +626,7 @@ de [órgão de origem].
 §1º, da Lei 12.016/2009, cabe novo pedido ao presidente deste [STJ/STF]:
 
     [texto literal do art. 15, §1º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm | situação: [situacao] | lei: Lei-12016-2009
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm | situação: [situacao] | norma: Lei-12016-2009
 
 II, DA DECISÃO IMPUGNADA
 
@@ -670,7 +667,7 @@ que impede ato de controle de fronteiras. 2-3 parágrafos concretos.]
 IV, DO PEDIDO LIMINAR (art. 15, §4º, omitir se não houver urgência imediata)
 
     [texto literal do art. 15, §4º via MCP, sem aspas, recuado, justificado, fonte menor]
-    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm | situação: [situacao] | lei: Lei-12016-2009
+    Fonte: [citacao] | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm | situação: [situacao] | norma: Lei-12016-2009
 
 A plausibilidade do direito invocado decorre da grave lesão demonstrada no item III.
 A urgência reside em [demonstrar: quando a decisão começa a ser executada; qual

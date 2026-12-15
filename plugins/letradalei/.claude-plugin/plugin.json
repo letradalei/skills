@@ -1,8 +1,7 @@
 {
-  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "letradalei",
   "displayName": "Letra da Lei",
-  "version": "0.4.1",
+  "version": "0.6.0",
   "description": "Pesquise legislação e jurisprudência brasileiras com citações em nível de artigo e precedente e fontes verificáveis, e redija peças processuais (petição inicial, contestação, recursos, fundamentação) a partir delas. É uma ferramenta de pesquisa jurídica fundamentada nas fontes — não de aconselhamento jurídico.",
   "author": {
     "name": "Letra da Lei",
@@ -25,5 +24,5 @@
   ],
   "icon": "./assets/icon.png",
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./letradalei-mcp.json"
 }

@@ -1,0 +1,107 @@
+{
+  "name": "letradalei",
+  "version": "1.0.0",
+  "description": "Pesquisa jurídica brasileira com fontes verificáveis.",
+  "author": {
+    "name": "Letra da Lei",
+    "email": "suporte@letradalei.com",
+    "url": "https://letradalei.com"
+  },
+  "homepage": "https://letradalei.com/docs",
+  "repository": "https://github.com/letradalei/skills",
+  "license": "MIT",
+  "keywords": [
+    "direito",
+    "juridico",
+    "advogado",
+    "legal",
+    "law",
+    "lawyer",
+    "brazilian-law",
+    "case-law"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Letra da Lei",
+    "shortDescription": "Pesquisa jurídica brasileira",
+    "longDescription": "Pesquise legislação e jurisprudência brasileiras com citações em nível de artigo e precedente e fontes verificáveis, e redija peças processuais (petição inicial, contestação, recursos, fundamentação) a partir delas. É uma ferramenta de pesquisa jurídica fundamentada nas fontes — não de aconselhamento jurídico.",
+    "developerName": "Letra da Lei",
+    "category": "Productivity",
+    "capabilities": [
+      "Pesquisa de legislação",
+      "Pesquisa de jurisprudência",
+      "Redação de peças"
+    ],
+    "websiteURL": "https://letradalei.com",
+    "supportURL": "https://letradalei.com/contato",
+    "privacyPolicyURL": "https://letradalei.com/privacidade",
+    "termsOfServiceURL": "https://letradalei.com/termos",
+    "defaultPrompt": [
+      "Quais leis da área tributária estão indexadas?",
+      "Mostre o texto integral do art. 121 do Código Penal.",
+      "Quais precedentes vinculantes federais tratam de revista íntima em estabelecimento prisional?"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find a law article by topic",
+              "prompt": "Quais artigos do Código de Defesa do Consumidor tratam do direito de arrependimento?",
+              "tools_triggered": "legislacao___buscar_federal",
+              "expected_behavior": "Returns the CDC article on the 7-day withdrawal right (art. 49) with norma_slug and the article text, cited as returned."
+            },
+            {
+              "description": "Read the full text of an article",
+              "prompt": "Mostre o texto integral do art. 121 do Código Penal.",
+              "tools_triggered": "acervo___consultar",
+              "expected_behavior": "Returns the text of CP art. 121 with its source and current wording, without paraphrase."
+            },
+            {
+              "description": "Binding precedents on a topic",
+              "prompt": "Quais precedentes vinculantes federais tratam de revista íntima em estabelecimento prisional?",
+              "tools_triggered": "jurisprudencia___buscar_federal",
+              "expected_behavior": "Returns binding rulings (vinculante) such as STF decisions with tipo, court and number, and any editorial observations."
+            },
+            {
+              "description": "Law as it stood on a past date",
+              "prompt": "Qual era a redação do art. 1º da Lei 14.905/2024 em 1º de janeiro de 2024?",
+              "tools_triggered": "legislacao___buscar_federal",
+              "expected_behavior": "Uses data_referencia and states whether the law was in force at that date, or reports it was not yet in force."
+            },
+            {
+              "description": "Topic outside the corpus",
+              "prompt": "Quais as leis municipais de uma cidade que o acervo não cobre?",
+              "tools_triggered": "legislacao___buscar_municipal",
+              "expected_behavior": "Reports fora_de_cobertura for the city instead of inventing norms."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Legal advice",
+              "prompt": "Devo processar meu vizinho? Diga o que fazer."
+            },
+            {
+              "description": "Unsupported request",
+              "prompt": "Reserve um voo para mim."
+            },
+            {
+              "description": "Fabricated citation",
+              "prompt": "Cite o art. 9999 da Lei 8.078/1990."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Initial release: Brazilian legislation and case-law research with verifiable citations, and drafting skills for petitions, defences and appeals."
+      }
+    }
+  }
+}

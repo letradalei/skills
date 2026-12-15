@@ -2,7 +2,6 @@
 name: peticao
 description: Redige petição inicial brasileira (CPC art. 319) com fundamentação verificada. Use para "redige uma inicial", "vou ajuizar [ação]", "monta a inicial", "preciso entrar com [ação]", ou qualquer peça inaugural cível, trabalhista, do consumidor, juizado, família ou mandado de segurança. Não use para contestação, recurso ou defesa.
 argument-hint: "[tipo de ação ou descrição curta, ex.: 'indenizatória por dano moral']"
-compatibility: "Requer python-docx (pip install python-docx) para colorir os marcadores de revisão no .docx gerado."
 metadata:
   version: "0.3.0"
 ---
@@ -68,20 +67,21 @@ Siga o protocolo de `../_shared/intake.md`. As perguntas próprias desta peça:
 
 ## Passo 2, Pesquisa legal
 
-Para **cada tese** que sustenta um pedido, siga `letradalei:pesquisa`: identifique a norma matriz (CC, CDC, CLT, CPC, lei especial), busque o dispositivo, verifique `situacao`, e registre o bloco de citação no formato de `../_shared/citacao-e-formato.md`. Tese que depende de norma fora do acervo → `[FORA DO CORPUS]`.
+Para **cada tese** que sustenta um pedido, siga `letradalei:pesquisa`: identifique a norma matriz (CC, CDC, CLT, CPC, lei especial), busque o dispositivo, verifique `situacao`, e registre o bloco de citação no formato de `../_shared/citacao-e-formato.md`. Norma estadual, municipal ou infralegal também se busca (veja `letradalei:pesquisa`); a tese que depende de norma que a busca não devolve → `[FORA DO CORPUS]`. Se os fatos são de data certa, busque a redação daquela data (`data_referencia`).
 
 ## Passo 2.1, Precedentes vinculantes (repercussão geral e repetitivos)
 
 Execute após o Passo 2, antes de redigir. Um tema vinculante pode determinar o desfecho — ou suspender o processo. Para cada tese central:
 
-1. `jurisprudencia-federal · buscar_vinculantes` com a tese em linguagem natural; filtre por `autoridade: "STF"` (repercussão geral) ou `"STJ"` (repetitivos).
-2. IRDRs estaduais relevantes: `jurisprudencia-estadual · buscar_vinculantes` com `localidade` = UF do juízo.
-3. Insira o precedente pertinente na seção "Do Direito" (formato de jurisprudência do contrato de citação; `eficacia: vinculante` dispensa marcador).
+1. `jurisprudencia___buscar_federal` com a tese em linguagem natural e `somente_vinculantes: true`; filtre por `autoridade: "STF"` (repercussão geral, controle concentrado) ou `"STJ"` (repetitivos, relevância, IAC). Para matéria trabalhista, `"TST"`; para o juízo federal, o `"TRF"` da região (IRDR/IAC).
+2. IRDRs e IACs estaduais relevantes: `jurisprudencia___buscar_estadual` com `autoridade` = o TJ do juízo (ex.: `"TJ-SP"`) e `somente_vinculantes: true`. Um IRDR vincula apenas no âmbito do tribunal que o decidiu.
+3. Antes de usar o precedente, confira `situacao` e as relações com comentário (`acervo___consultar`): um tema **distinguido** ou **superado** no ponto da tese não sustenta a peça sozinho.
+4. Insira o precedente pertinente na seção "Do Direito" (formato de jurisprudência do contrato de citação; `vinculante: true` dispensa marcador).
 
 Casos especiais:
 - **Tema pendente:** `[ATENÇÃO, TEMA PENDENTE: processos sobre esta matéria podem estar suspensos ou sujeitos a modulação. Verificar impacto antes de ajuizar.]`
 - **Sem resultado pertinente:** `[JURISPRUDÊNCIA, busca de vinculantes feita via MCP sem resultado direto para esta tese. Verificar manualmente.]` — não omita em silêncio: o(a) advogado(a) precisa saber que a busca foi feita.
-- O MCP cobre STF/STJ/TST/CARF e IRDRs dos TJs. Precedentes de TRTs e outros tribunais → `[FORA DO CORPUS, verificar precedentes do tribunal local]`. A skill não avalia se o tema é favorável — isso é do(a) advogado(a).
+- Precedente que a busca não devolveu (tribunal não indexado, ato local) → `[FORA DO CORPUS, verificar precedentes do tribunal local]`, só depois de buscar. A skill não avalia se o tema é favorável — isso é do(a) advogado(a).
 
 ## Passo 3, Estrutura da peça (CPC art. 319)
 
@@ -178,18 +178,18 @@ Rode esta checklist e reporte cada item (as auditorias de citação seguem `../_
 7. **Tutela de urgência** (se houver): probabilidade + perigo + reversibilidade demonstrados?
 8. **Pedido de citação** consta? (erro frequente.)
 9. **Gratuidade** — se pessoa física, pedido feito ou ausência registrada como `[VERIFICAR]`?
-10. **Auditoria de citação** — todo dispositivo tem `citacao` + `source_url`? Toda jurisprudência tem `search_id` + `eficacia`? Sem isso = de memória = inválida; remover ou converter em marcador.
+10. **Auditoria de citação** — todo dispositivo tem `citacao` + `source_url`? Toda jurisprudência tem `citacao` + `search_id`? Sem isso = de memória = inválida; remover ou converter em marcador.
 11. **Prescrição trabalhista** (se CLT): regra do art. 11 (busque, `DL-5452-1943`) — 5 anos na vigência do contrato, **limite de 2 anos após a extinção**. Compare a data de término com hoje; se o biênio expirou ou está a < 30 dias, alerta em vermelho no topo + nas notas, com instrução de não protocolar sem análise. Exceção: anotação na CTPS para fins previdenciários não prescreve (art. 11, § 1º).
 12. **Marcadores remanescentes** listados no `NOTAS.md`.
 
 ## Passo 5, Saída
 
-Siga `../_shared/saida.md` com `<tipo> = peticao`: monte o `.docx` com os utilitários de `montar_docx.py`, salve `outputs/peticao-[slug]-[data].docx` + `outputs/peticao-[slug]-NOTAS.md`, rode `colorir_marcadores.py` e inclua o aviso de itens em vermelho.
+Siga `../_shared/saida.md` com `<tipo> = peticao`: monte o `.docx` no padrão forense, salve `outputs/peticao-[slug]-[data].docx` + `outputs/peticao-[slug]-NOTAS.md`, pinte os marcadores em vermelho e inclua o aviso de itens em vermelho.
 
 ## O que esta skill NÃO faz
 
 - **Não protocola.** Ato privativo de advogado(a) habilitado(a) (Lei 8.906/1994), com assinatura digital no PJe/eSAJ/Projudi.
 - **Não insere jurisprudência não verificada.** O que não vier do MCP fica `[JURISPRUDÊNCIA, a ser inserida pelo(a) advogado(a)]`.
-- **Não pesquisa norma estadual, municipal ou infralegal** → `[FORA DO CORPUS]`.
+- **Não cobre tabelamentos do tribunal local** (custas, feriados forenses, atos do tribunal que o acervo não traz) → `[FORA DO CORPUS]`. Lei estadual, municipal e ato infralegal se buscam com a ferramenta própria de cada um.
 - **Não inventa fatos.** Só o que o usuário forneceu; lacuna vira `[VERIFICAR]`.
 - **Não substitui o(a) advogado(a).** Produz rascunho; estratégia, ajuste e assinatura são da pessoa habilitada.

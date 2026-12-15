@@ -2,7 +2,6 @@
 name: contestacao
 description: Redige contestação cível brasileira (CPC arts. 335–342), preliminares (art. 337), mérito com impugnação especificada e eventual reconvenção, fundamentada. Use para "redige uma contestação", "preciso contestar", "fui citado, monta a defesa", "resposta à inicial". Não use para recurso, embargos ou peças posteriores à fase postulatória.
 argument-hint: "[descrição curta, ex.: 'contestação em ação de cobrança' ou caminho do PDF da inicial]"
-compatibility: "Requer python-docx (pip install python-docx) para colorir os marcadores de revisão no .docx gerado."
 metadata:
   version: "0.3.0"
 ---
@@ -101,7 +100,7 @@ Para cada fato narrado na inicial, classifique internamente (para fins de estrat
 
 ## Passo 3, Pesquisa legal
 
-Para cada tese, preliminar ou mérito, siga `letradalei:pesquisa`: identifique a norma, busque o dispositivo, verifique `situacao` e registre o bloco de citação no formato de `../_shared/citacao-e-formato.md`. Norma fora do acervo → `[FORA DO CORPUS]`.
+Para cada tese, preliminar ou mérito, siga `letradalei:pesquisa`: identifique a norma, busque o dispositivo, verifique `situacao` e registre o bloco de citação no formato de `../_shared/citacao-e-formato.md`. Norma estadual, municipal ou infralegal também se busca (veja `letradalei:pesquisa`); só o que a busca não devolve vira `[FORA DO CORPUS]`. Se os fatos são de data certa, busque a redação daquela data (`data_referencia`).
 
 ## Passo 4, Estrutura da peça
 
@@ -224,12 +223,12 @@ OAB/[UF] nº [...]
 3. **Impugnação especificada** (art. 341). Cada fato da inicial classificado? Lacuna = confissão ficta, perigosíssimo.
 4. **Pedido contraposto vs. reconvenção.** Se rito é juizado, é pedido contraposto (Lei 9.099), verificar.
 5. **Documentos.** Procuração + comprovantes da versão da(o) ré(u), listados?
-6. **Auditoria de citação** (segue `../_shared/citacao-e-formato.md`): todo dispositivo tem `citacao` + `source_url`? Toda jurisprudência tem `search_id` + `eficacia`? Sem isso = de memória = inválida; remover ou converter em marcador.
+6. **Auditoria de citação** (segue `../_shared/citacao-e-formato.md`): todo dispositivo tem `citacao` + `source_url`? Toda jurisprudência tem `citacao` + `search_id`? Sem isso = de memória = inválida; remover ou converter em marcador.
 7. **Marcadores remanescentes:** `[VERIFICAR]`, `[CITAÇÃO PENDENTE]`, `[FORA DO CORPUS]`, `[JURISPRUDÊNCIA]`, `[DOC. A NUMERAR]`, todos listados no `NOTAS.md`.
 
 ## Passo 6, Saída
 
-Siga `../_shared/saida.md` com `<tipo> = contestacao`: monte o `.docx` com os utilitários de `montar_docx.py`, salve `outputs/contestacao-[slug]-[data].docx` + `outputs/contestacao-[slug]-NOTAS.md`, rode `colorir_marcadores.py` e inclua o aviso de itens em vermelho.
+Siga `../_shared/saida.md` com `<tipo> = contestacao`: monte o `.docx` no padrão forense, salve `outputs/contestacao-[slug]-[data].docx` + `outputs/contestacao-[slug]-NOTAS.md`, pinte os marcadores em vermelho e inclua o aviso de itens em vermelho.
 
 ## O que esta skill NÃO faz
 
